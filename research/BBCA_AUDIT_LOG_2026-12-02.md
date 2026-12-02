@@ -585,3 +585,40 @@ Calculation details:
 
 ### Next audit step
 Reconcile the forecast drivers with official FY26 full-year results and FY27 management guidance when published. Until then, use October 2026 monthly publication as the latest bank-only actual checkpoint and maintain the distinction between bank-only actuals and consolidated analyst forecasts. Revisit KB ROAE basis and the analyst-specific CoC definitions before constructing any blended forecast.
+
+
+## 23. Analyst target-price normalization against common reference price — 2 Dec 2026
+
+### Method
+Use the audit's last confirmed market close, Rp6,075 on 1 Dec 2026, as a common arithmetic reference. This is NOT a confirmed 2 Dec closing price and does not refresh any analyst's target-price date or assumptions. Target prices are from reports published on different dates and are not contemporaneous forecasts.
+
+### Common-price comparison
+
+| Broker | Published target | Valuation basis | Implied price upside vs Rp6,075 |
+|---|---:|---|---:|
+| DBS Vickers (24 Nov) | Rp7,300 | 2.8x FY27F P/BV | +20.16% |
+| KIS / UOB Kay Hian (25 Nov) | Rp6,600 | 2.5x FY27F P/B | +8.64% |
+| Kiwoom (2 Nov) | Rp7,150 | 60% P/BV + 40% DDM | +17.70% |
+| KB Valbury (2 Nov) | Rp9,480 | 3.6x FY27F P/B | +56.05% |
+
+### Implied multiple cross-check
+- Using FY27F BVPS references already extracted in the audit: DBS Rp2,631; KIS approximately Rp2,640 (implied from its target/multiple); KB Valbury approximately Rp2,606.79 (derived from forecast shareholder equity and 123.275bn shares).
+- Common Rp6,075 reference price implies approximately 2.30x–2.33x FY27F P/B across those BVPS references. This range is a derived approximation, not a single standardized consensus P/B.
+- DBS target / Rp2,631 BVPS implies about 2.78x, consistent with its 2.8x headline.
+- KIS target / implied Rp2,640 BVPS implies 2.50x, consistent with its 2.5x headline.
+- KB target / derived Rp2,606.79 BVPS implies about 3.64x, broadly consistent with its 3.6x rounded headline.
+- Kiwoom's Rp7,150 blended target implies about 2.72x when divided by the same Rp2,631 BVPS reference, but this ratio is NOT its valuation method: the target explicitly combines P/BV and DDM. Do not label it a pure P/B target multiple.
+
+### Interpretation
+- The common-price normalization confirms that the target-price spread is not primarily explained by a different current-price denominator. It is largely a consequence of different valuation methods and selected multiples / cost-of-equity assumptions.
+- KB Valbury's target is the clear high-end outlier (+56.1% from the common reference), requiring a substantially higher justified P/B multiple than DBS and KIS. Its FY27F ROAE basis remains unreconciled (Section 20), making the high multiple especially sensitive to an unverified profitability denominator.
+- DBS and Kiwoom are closer on implied price upside, but Kiwoom's DDM leg is not fully reproducible (Section 21).
+- KIS is the most conservative target among these four and explicitly raises CoE due to structural market risks. It also warns that incremental NIM recovery and further provision benefits may be limited.
+- Analyst target prices are not probability-weighted outcomes and do not establish intrinsic value. The common-price upside calculation excludes dividends, taxes, transaction costs and future price changes.
+
+### MEQI test implications
+- CONFIRMED: all four target prices have been recalculated against the same last-confirmed Rp6,075 reference.
+- PARTIAL: target P/B multiples broadly reconcile to analyst-reported headline multiples for DBS, KIS and KB; Kiwoom is a blended model and must remain separately classified.
+- UNVERIFIED: a defensible probability-weighted target or independent fair value. The valuation inputs and model bases are not yet sufficiently harmonized.
+- MEQI should display target-price date, reference-price date, method (pure P/B vs blended), target multiple, BVPS basis, implied upside and unresolved model warnings as separate fields. Never sort broker targets as if they were directly comparable fair values.
+- The next independent valuation work should be a transparent scenario model using official actuals and explicitly declared assumptions, not a simple average of broker targets.
