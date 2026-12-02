@@ -1284,3 +1284,46 @@ High starting capital and liquidity buffers provide capacity, but forecast loan 
 
 ### Next audit step
 Audit valuation cross-checks and market expectations: reconcile analyst target-price assumptions, dividend timing, book-value basis and reverse-implied ROE/CoE; stress NIM, credit cost, payout, RWA and terminal assumptions. Then compile the MEQI final scorecard and unresolved evidence register.
+
+
+## 34. Analyst target-price cross-check and reverse-valuation consistency — 2 Dec 2026
+
+### Scope
+Compare the four analyst target prices already audited in Sections 19–23 against the latest confirmed BBCA close Rp6,075 (1 Dec 2026). Reconstruct target P/B where FY27F BVPS is available. Do not interpret target prices as independent evidence of intrinsic value: each target inherits its broker's forecast and valuation assumptions.
+
+### Target-price comparison
+| Broker | Target price | FY27F BVPS reference | Implied target P/B | Upside vs Rp6,075 |
+|---|---:|---:|---:|---:|
+| KIS / UOB Kay Hian | Rp6,600 | Rp2,640 (implied from 2.5x) | 2.50x | 8.64% |
+| Kiwoom | Rp7,150 | Rp2,631 | 2.72x | 17.70% |
+| DBS | Rp7,300 | Rp2,631 | 2.77x | 20.16% |
+| KB Valbury | Rp9,480 | approx Rp2,633 (implied from 3.6x) | 3.60x | 56.05% |
+
+- Target range: Rp6,600–Rp9,480.
+- Median target: Rp7,225; arithmetic mean Rp7,632.5. The mean is distorted upward by KB Valbury's outlier target and should not be presented as consensus.
+- Three targets cluster between Rp6,600 and Rp7,300. KB Valbury's Rp9,480 requires a materially higher valuation multiple (3.6x FY27F book) and a ROAE assumption whose denominator/basis remains unresolved (Section 26).
+- Upside percentages are mechanical comparisons to Rp6,075; they exclude dividends, transaction costs and target-price horizon uncertainty.
+
+### Reverse-valuation consistency
+- DBS target: Rp7,300 / Rp2,631 = 2.775x target P/B. Using DBS's stated ROAE20.8% and terminal g3%, justified PBV implies CoE approximately 9.41%, consistent with its stated 9.4% target-valuation CoE. This confirms internal formula consistency, not forecast accuracy.
+- DBS market price Rp6,075 under the same ROE/g/BVPS assumptions implies CoE approximately10.71% (Section 30), materially above its target CoE.
+- Kiwoom target: Rp7,150 / Rp2,631 = 2.718x. Its overall target is a 60% P/B and 40% DDM blend; its DDM CoE12.72% and g5% cannot be reverse-engineered from the blended target P/B alone. The DDM leg itself remains only partially reproducible (Section 21).
+- KIS target uses 2.5x FY27F P/B and implied BVPS about Rp2,640; its target arithmetic is clear, but its own forecast ROE/CoE bridge is not fully reconstructed in the available report extract.
+- KB target uses 3.6x FY27F P/B; the ROAE denominator issue and target-multiple justification remain unresolved. Treat as a high-case broker opinion, not a base case.
+- Do not average the four targets into a MEQI intrinsic value. Their report dates, forecast bases, valuation methods and risk assumptions differ.
+
+### Status
+- CONFIRMED: target prices, target multiples / BVPS references and upside calculations reproduce from the analyst figures already recorded in Sections 19–23.
+- PARTIAL: DBS target valuation formula reconciles to stated 9.4% CoE; Kiwoom and KIS valuation mechanics are partly reproducible; KB target multiple is identified but its ROAE basis remains unresolved.
+- UNVERIFIED: relative predictive accuracy of each broker and probability that any target is reached within its stated horizon.
+- INSUFFICIENT DATA: a broker-consensus intrinsic value or statistically weighted target.
+
+### MEQI controls
+1. Store target price, target horizon, price reference date, forecast year, BVPS basis, valuation method, ROE, CoE and terminal growth as separate fields.
+2. Recalculate implied target multiple and reverse assumptions; flag inconsistent formula arithmetic.
+3. Exclude targets with unresolved forecast/entity basis from weighted consensus, or show them separately with an explicit caveat.
+4. Never calculate a mean target without showing the median and outlier influence.
+5. Keep broker targets as external benchmarks, not as training labels for intrinsic value unless subsequent realized outcomes are collected and evaluated.
+
+### Next audit step
+Run an integrated scenario stress test across NIM, credit cost, operating expenses, RWA/capital, payout, CoE and terminal ROE. Then finalize a MEQI BBCA audit scorecard with resolved findings, partial findings, blockers and explicit handoff criteria.
