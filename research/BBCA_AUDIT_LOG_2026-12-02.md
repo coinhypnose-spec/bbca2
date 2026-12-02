@@ -92,6 +92,48 @@ https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.asp
 - At Rp6,075, provisional PER on EPS Rp480.40 is about 12.65x; PBV on BVPS Rp2,258.29 is about 2.69x.
 - Valuation remains PROVISIONAL: confirm exact 10M25 net profit source, whether denominator should use weighted-average or period-end shares, treasury-share treatment, and whether a bank-only or consolidated framework is being valued. Do not mix individual EPS with consolidated equity or ratios.
 
+
+
+## 9. Completed earnings and valuation reconciliation — 2 Dec 2026
+Official October 2025 BCA monthly report (individual, unaudited):
+https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2025/20251114-laporan-keuangan-publikasi-bulanan-oktober-2025-eng.pdf
+Official October 2026 BCA monthly report (individual, unaudited):
+https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-eng.pdf
+Official FY2025 audited individual report:
+https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20260127-financial-report-december-2025.pdf
+- FY2025 individual net profit: Rp57.099198 T.
+- 10M25 individual net profit: Rp48.256793 T.
+- 10M26 individual net profit: Rp50.379300 T.
+- Rebuilt individual TTM net profit: 57.099198 - 48.256793 + 50.379300 = Rp59.221705 T.
+- The prior conversational TTM net profit calculation is CONFIRMED arithmetically; source for 10M25 is now verified.
+- October 2025 / October 2026 individual income statement:
+  - Interest income: Rp76.761213 T -> Rp79.373731 T (+3.40%).
+  - Interest expense: Rp10.285607 T -> Rp11.298449 T (+9.85%).
+  - NII: Rp66.475606 T -> Rp68.075282 T (+2.41%).
+  - Impairment expense: Rp3.121932 T -> Rp2.356432 T (-24.52%).
+  - Operating profit: Rp59.642586 T -> Rp62.069778 T (+4.07%).
+  - Analyst-defined PPOP (operating profit + impairment expense): Rp62.764518 T -> Rp64.426210 T (+2.65%). This is an analyst calculation, not a separately reported BCA metric.
+  - Net profit: Rp48.256793 T -> Rp50.379300 T (+4.40%).
+- Interpretation: interest expense growth was materially faster than interest income growth. This explains why NII growth is weaker than gross interest income growth and is a key margin/funding-cost risk. Lower impairment expense helped net profit growth exceed NII growth.
+
+### 10. Weighted shares, EPS and BVPS — provisional precision
+Official 9M26 consolidated interim note 35:
+https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf
+- Weighted average ordinary shares (including treasury-stock adjustment): 122,862,306,362 for 9M26 and 123,259,020,623 for 9M25.
+- These are issuer-level weighted-average share counts disclosed in the consolidated note. They are useful as a denominator range/reference, but they are not an exact 12-month weighted average for the bank-only TTM profit calculation.
+- TTM individual net profit Rp59.221705 T divided by 9M26 weighted-average shares gives indicative EPS Rp482.02; divided by 9M25 weighted-average shares gives Rp480.47. Indicative EPS range: Rp480.47–482.02, not an exact audited TTM EPS.
+- October 2026 individual equity: Rp278.390270 T.
+- October 2026 paid-in capital net of treasury stock is Rp1.534518 T. At Rp12.50 nominal value per share, this implies 122.76144bn shares outstanding; derived denominator must be labelled analyst-calculated.
+- Indicative BVPS: Rp278.390270 T / 122.76144bn = Rp2,267.73.
+- At last confirmed market close Rp6,075 on 1 Dec 2026, indicative PER is 12.60x–12.65x and PBV 2.68x. The 2 Dec 2026 Ajaib quote page was captured at 05:30 WIB and does not establish the 2 Dec closing price.
+- Valuation is better grounded but remains PARTIAL because bank-only TTM EPS exact 12-month weighted-average shares are not directly disclosed in the monthly statements, and price is the last confirmed close rather than a confirmed 2 Dec close.
+
+## 11. Interpretation update
+- Key near-term risk: interest expenses grew 9.85% while interest income grew 3.40% over 10M YoY.
+- This indicates funding-cost / asset-liability repricing pressure and supports keeping the NIM recovery assumption conservative.
+- Analyst-calculated PPOP growth of 2.65% shows underlying pre-provision operating growth is positive but modest.
+- Valuation at about 12.6x indicative bank-only TTM earnings and 2.68x bank-only book value is not an obvious deep-value entry; upside depends on earnings growth and sustained premium franchise economics.
+
 ## Important data limitations
 - October monthly report is individual and does not supply full October NPL/LAR/staging ratios.
 - October NPL, LAR, NPL coverage, LAR coverage and stage migration remain INSUFFICIENT DATA.
@@ -115,7 +157,7 @@ https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.asp
 - Consolidated LAR / NPL nominal balances: CONFIRMED from official BCA presentation.
 - October NPL / LAR / staging: INSUFFICIENT DATA.
 - Macro / sector context through Oct-26 and BI policy through Nov-26: CONFIRMED.
-- Valuation: PARTIAL / PROVISIONAL pending exact 10M25 source and final price / share-count reconciliation.
+- 10M25 individual net profit and TTM net profit arithmetic: CONFIRMED.\n- TTM EPS: PARTIAL / indicative range pending exact 12-month weighted-average share count.\n- October individual BVPS: CALCULATED from official equity and derived shares outstanding.\n- PER/PBV: PARTIAL / indicative at last confirmed 1 Dec close, not confirmed 2 Dec close.
 
 ## Next actions
 1. Verify exact 10M25 individual net profit from the official October 2025 BCA monthly report.
