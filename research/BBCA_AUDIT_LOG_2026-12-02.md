@@ -689,3 +689,49 @@ These reverse-implied ROEs are diagnostics only. They are not broker forecasts a
 
 ### Next audit step
 Reconcile the FY27 BVPS / equity bridge and sustainable ROE using official consolidated financial statements and analyst forecast bridges. Then add a bank-specific residual income cross-check and scenario probabilities only if evidence supports them. Keep the present scenario table as a transparent sensitivity baseline, not a recommendation.
+
+
+## 25. Consolidated equity bridge and actualized ROE cross-check — 2 Dec 2026
+
+### Source and reporting basis
+Primary source: BCA consolidated unaudited interim financial statements as at / for the nine months ended 30 September 2026, published 27 October 2026. The report compares 30 September 2026 with audited 31 December 2025 balances. Amounts below are Rp trillion unless stated otherwise. Official report URL:
+https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf
+
+### Verified consolidated equity bridge
+- Equity attributable to parent: Rp281.466478T at 31 Dec 2025 and Rp283.419338T at 30 Sep 2026; increase Rp1.952860T.
+- 9M26 net income attributable to parent: Rp45.215827T.
+- 9M26 total comprehensive income attributable to parent: Rp43.317975T. This includes the impact of negative FVOCI movements and other comprehensive items.
+- Cash dividends recognized in equity during 9M26: Rp40.056102T.
+- Treasury shares acquired: Rp1.309013T.
+- Reconciliation: 281.466478 + 43.317975 - 40.056102 - 1.309013 = 283.419338T. Difference after rounding: zero.
+- Total group equity including non-controlling interests: Rp283.661035T at 30 Sep 2026, versus Rp281.687555T at 31 Dec 2025.
+- Reported 9M26 parent-attributable net income was Rp45.215827T vs Rp43.397415T in 9M25 (+4.19%). Total consolidated net income was Rp45.238712T vs Rp43.413463T.
+- Weighted-average ordinary shares for EPS: 122.862306362bn. Issued shares: 123.27505bn. Shares held as treasury at 30 Sep 2026: 433.2987m, giving 122.8417513bn shares outstanding per ownership table.
+- Approximate parent-attributable BVPS at 30 Sep 2026 = Rp283.419338T / 122.8417513bn = Rp2,307.19. This is a derived point-in-time BVPS using period-end outstanding shares, not the weighted-average EPS share count.
+
+### Actualized ROE diagnostic
+- Average parent-attributable equity for 9M26, using simple average of 31 Dec 2025 and 30 Sep 2026 balances: (281.466478 + 283.419338)/2 = Rp282.442908T.
+- 9M26 parent-attributable net income / average equity = 16.01% for nine months.
+- Simple annualization by 4/3 = approximately 21.35%. This is a mechanical annualized diagnostic, not a reported full-year ROE and not a forecast. It is not directly interchangeable with broker ROAE if their averaging, period, or entity definitions differ.
+- The result is broadly in the vicinity of DBS 20.8% and Kiwoom 20.7% FY27 forecast ROE, but the periods differ: actualized 9M26 annualized versus FY27 forecast. Treat as a directional reasonableness check only.
+- This actualized consolidated basis is materially better suited to the consolidated analyst forecast comparison than the prior October monthly parent-only data. The October monthly publication remains useful for more current parent-only operating trends, but should not be mixed into consolidated ROE without reconciliation.
+
+### Equity-retention and dividend interpretation
+- 9M26 net income is not the same as the increase in book equity. The equity bridge shows Rp40.056T of dividends and Rp1.309T of treasury-share purchases, plus negative OCI/FVOCI effects embedded in total comprehensive income.
+- Cash dividend outflow includes Rp34.528224T final payment for FY25 and interim FY26 distributions of Rp2.456835T (Q2) and Rp3.071043T (Q3), totaling Rp40.056102T. The report confirms these interim distributions.
+- Therefore, book-equity growth should be modeled from net income less dividends and buybacks plus OCI and other equity movements, not by simply adding all net income to opening equity.
+- A high payout does not automatically imply low book-value growth if ROE and earnings growth are high, but buybacks and OCI must be represented explicitly in the bridge.
+
+### Residual income model readiness
+A complete residual-income valuation is NOT yet calculated in this section. It requires a coherent sequence of opening common equity/book value, forecast net income attributable to parent, dividends and buybacks, and terminal ROE / cost of equity / growth assumptions on the same consolidated basis. Broker forecasts currently provide some of these inputs but not a fully reconciled common equity bridge for all years and brokers. Do not fill missing years or payout timing with invented assumptions.
+
+### MEQI test implications
+- CONFIRMED: official consolidated equity movement reconciles exactly from opening equity to closing equity using comprehensive income, dividends and treasury-share purchases.
+- CONFIRMED: 9M26 parent-attributable net income and equity balances support a mechanically annualized ROE diagnostic of approximately 21.35%.
+- CONFIRMED: approximate Sep-26 consolidated parent BVPS is Rp2,307.19 using period-end outstanding shares, distinct from analyst FY27F BVPS Rp2,631.
+- PARTIAL: the annualized ROE diagnostic is directionally comparable with analyst forecast ROEs, but the period and methodology differ.
+- UNVERIFIED: sustainable normalized ROE, official consolidated FY27 BVPS, and a complete forecast equity bridge.
+- INSUFFICIENT DATA: a defensible residual-income terminal value or probability-weighted fair value. Do not publish one yet.
+
+### Next audit step
+Reconstruct each analyst's FY26-FY28 consolidated equity roll-forward, explicitly mapping opening book value, net income, cash dividends, treasury shares and other comprehensive income. Use the reconciled 9M26 official consolidated equity statement as the historical anchor. Then run a residual-income cross-check only for forecast series whose book-value and payout bridges reconcile.
