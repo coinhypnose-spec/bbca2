@@ -1327,3 +1327,84 @@ Compare the four analyst target prices already audited in Sections 19–23 again
 
 ### Next audit step
 Run an integrated scenario stress test across NIM, credit cost, operating expenses, RWA/capital, payout, CoE and terminal ROE. Then finalize a MEQI BBCA audit scorecard with resolved findings, partial findings, blockers and explicit handoff criteria.
+
+
+## 35. Integrated operational, credit, capital and payout stress test — 2 Dec 2026
+
+### Purpose and model boundary
+This is a mechanical stress test using disclosed October 2026 bank-only balances and analyst FY27 earnings/payout anchors. It is not a forecast, not a probability-weighted scenario and not a complete bank simulation. Rate, credit-cost and RWA shocks are kept separate where timing and repricing assumptions are not known.
+
+### Interest-rate / repricing sensitivity — bank-only October balances
+Inputs:
+- October 2026 bank-only loans: Rp1,038.686T.
+- Time deposits: Rp181.233T.
+- Illustrative parallel rate change: 25bp.
+- Only the specified proportion of each balance is assumed to reprice; this is a mechanical annual run-rate, not a net NIM forecast.
+
+| Balance repriced | 25bp loan-yield change | 25bp time-deposit cost change |
+|---|---:|---:|
+| 10% | Rp0.260T | Rp0.045T |
+| 25% | Rp0.649T | Rp0.113T |
+| 50% | Rp1.298T | Rp0.227T |
+
+A fall in asset yield reduces income; a rise in deposit cost increases expense. Do not net these mechanically because current-account/savings repricing, repricing lags, maturity profile, loan mix, non-time-deposit funding and volume responses are not modeled. In particular, a 25bp change on a portion of time deposits is not a full deposit beta estimate.
+
+### Credit-cost stress — bank-only October loans
+Using bank-only loans Rp1,038.686T as a static exposure base:
+- +10bp annual CoC: approximately Rp1.039T incremental annual impairment.
+- +25bp: approximately Rp2.597T.
+- +50bp: approximately Rp5.193T.
+These are pre-tax mechanical increments assuming the shock applies to the entire balance for one year. They do not represent expected loss or a forecast of provisions. The baseline gross CoC in the 9M26 presentation is 0.4%; after-recovery CoC 0.3%. A through-cycle model must test higher CoC rather than extrapolate the recent benign level.
+
+### Operating-expense stress
+From the 9M26 consolidated presentation, operating expenses were Rp26.8T for nine months. Simple annualization gives Rp35.73T. A 5% increase on that annualized base would add approximately Rp1.79T annual operating expense before tax. This is a static stress only; it does not account for inflation, investment spending, scale benefits or cost actions.
+
+### Capital / RWA stress
+Starting consolidated CET1 ratio at Sep26: 26.99%. The following are mechanical ratio sensitivities assuming CET1 capital grows by the specified rate and RWA grows by the specified rate:
+
+| CET1 capital growth | RWA growth 10% | RWA growth 15% |
+|---|---:|---:|
+| 2% | 25.03% | 23.94% |
+| 5% | 25.76% | 24.64% |
+
+If RWA grows 15% while CET1 capital is flat, CET1 ratio falls to approximately 23.47%. These scenarios remain above the 9.99% minimum-capital-requirement row disclosed in the regulatory schedule, but that comparison does not replace full buffer/surcharge and supervisory headroom analysis. The key risk is not immediate threshold breach in these stylized cases; it is whether rapid RWA growth and distributions steadily consume management buffer.
+
+### Payout / retained-capital stress
+Using DBS FY27F net profit Rp65.148T as a scenario anchor:
+- 72% payout: dividends Rp46.907T; retained earnings Rp18.241T.
+- 85% payout: dividends Rp55.376T; retained earnings Rp9.772T.
+- Increasing payout from 72% to 85% reduces retained earnings by approximately Rp8.469T, before OCI, deductions, treasury shares and other regulatory adjustments.
+This shows why payout cannot be modeled independently from RWA growth and CET1. It is not a statement that BCA will pay 85%.
+
+### Valuation sensitivity linkage
+Section 29's residual-income grid spans Rp4,099–Rp7,088 across CoE10%–12%, terminal ROE18%–20% and g3%–5%. The operational stresses above would affect the forecast path through NII/NIM, provisions, costs, retained earnings and RWA; they should not be added as a separate arbitrary haircut to the Section29 values. A proper model must translate each stress into forecast net income, book value, regulatory capital and residual income without double counting.
+
+### Integrated risk interpretation
+- Earnings: modest PPOP growth and stronger dependence on provision normalization mean credit-cost stress can materially alter earnings.
+- Margins: loan repricing can support NII, but funding costs and deposit competition remain an offset; October monthly NIM recovery is not assumed permanent.
+- Capital: RWA growth has materially exceeded CET1 growth over the last year. High payout reduces internal capital generation.
+- Valuation: CoE and terminal ROE/g dominate long-term value; operational stresses influence these through actual cash earnings, risk and capital needs.
+- No single combined "bear case" price is published because the transmission from balance-sheet shocks to multi-year consolidated forecasts is not fully sourced.
+
+### Status
+- CONFIRMED: mechanical rate, credit-cost, expense, capital and payout sensitivity arithmetic from cited base balances / forecasts.
+- PARTIAL: relevance of shocks to operating and capital risk; exact pass-through to net profit and CET1 is not modeled.
+- UNVERIFIED: repricing shares, deposit beta, through-cycle CoC, future cost growth, RWA density and management capital targets.
+- INSUFFICIENT DATA: a fully integrated probability-weighted stress valuation.
+
+### MEQI controls
+1. Keep rate shocks, credit-cost shocks, opex shocks, RWA growth and payout shocks as separate scenario drivers.
+2. Translate pre-tax shocks through tax, earnings, retained earnings, OCI and regulatory deductions before changing CET1.
+3. Apply repricing only to evidenced repricing buckets and lags; do not net assets and liabilities without matched schedules.
+4. Model CoC against average loans / exposure at default, not only period-end balances, when detailed data become available.
+5. Recompute residual income from stressed annual book-value and earnings paths; do not apply arbitrary valuation haircuts on top.
+6. Report scenario assumptions and status, not just a single stress price.
+
+### Sources
+- BCA October 2026 monthly individual report: https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-ind.pdf
+- BCA 9M26 analyst presentation: https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-presentasi-perusahaan.pdf
+- BCA 9M26 regulatory capital report: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-financial-report-september-2026.pdf
+- DBS FY27 forecast: https://www.dbs.com.sg/treasures-private-client/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/BBCA_IJ_11242026.xml
+
+### Next audit step
+Prepare the final MEQI BBCA audit scorecard, classify all workstreams by status, list remaining evidence blockers, decide whether the research-only BBCA case is sufficiently complete to hand off, and define what the model has and has not demonstrated.
