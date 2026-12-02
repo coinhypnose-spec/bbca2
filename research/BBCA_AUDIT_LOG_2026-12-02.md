@@ -897,3 +897,91 @@ The other cited values remain:
 Corrected interpretation: with CoE fixed above g and ROE fixed, increasing g increases justified PBV in this constant-growth formula. The earlier Section 27 entry of 1.625x was an arithmetic error; preserve it as historical text and use this dated correction as the authoritative value.
 
 Status: CONFIRMED — recalculation directly from the stated formula.
+
+
+## 29. MEQI multi-stage residual-income sensitivity — 2 Dec 2026
+
+### Objective and model boundary
+Construct a transparent, parameterized residual-income sensitivity to test valuation mechanics, not to publish a definitive BBCA fair value. This is a scenario engine using explicit analyst-anchored and user/model assumptions. It is NOT a fully reconciled broker forecast because Section 26 identified missing OCI, buyback, NCI and exact equity-bridge items.
+
+### Starting point and reference
+- Starting parent-attributable BVPS: Rp2,307.19, derived from official consolidated parent equity at 30 Sep 2026 divided by period-end shares (Section 25).
+- Market reference: Rp6,075 closing price on 1 Dec 2026 (latest confirmed close in this audit; not a confirmed 2 Dec close).
+- Starting ROE: 20.8%, anchored to DBS FY27F ROAE as a scenario input, not an independently verified sustainable ROE.
+- Explicit forecast horizon: five annual periods.
+- Explicit-period payout: 72%, held constant for sensitivity. This is analyst-anchored to DBS FY27F, not a verified actual payout policy for all five future years.
+- ROE fades linearly from 20.8% in the first explicit year to the selected terminal ROE in year five.
+- Annual book value evolves mechanically as BV_t = BV_(t-1) × [1 + ROE_t × (1 - payout)]. This is a simplified bridge and excludes separate OCI, buybacks, NCI and other equity movements.
+- Annual residual income = (ROE_t - CoE) × opening BV_t.
+- Terminal value at end of year five = next-year residual income / (CoE - g), with terminal retention set to g / terminal ROE so that terminal book value growth equals g. Terminal payout is therefore 1 - g / terminal ROE.
+- Value per share = starting BVPS + PV(explicit-period residual income) + PV(terminal residual income value).
+
+### Sensitivity matrix — CoE fixed at 11%
+Values are indicative Rp/share, rounded to nearest rupiah. Rows are terminal ROE; columns are terminal growth. All cases satisfy g < CoE.
+
+| Terminal ROE | g=3% | g=4% | g=5% |
+|---|---:|---:|---:|
+| 18% | 4,632 | 4,854 | 5,150 |
+| 19% | 4,925 | 5,180 | 5,522 |
+| 20% | 5,221 | 5,511 | 5,898 |
+
+Against Rp6,075:
+- The displayed 3×3 grid ranges from Rp4,632 to Rp5,898, or approximately -23.8% to -2.9%.
+- Even the strongest case in this CoE=11% grid (terminal ROE20%, g5%) remains slightly below the 1 Dec 2026 reference price.
+- This is a sensitivity result, not a claim that market price is overvalued: terminal ROE, CoE, growth, starting BVPS and the simplified equity path are assumptions / imperfectly matched inputs.
+
+### Cost-of-equity sensitivity
+For terminal ROE rows 18% / 19% / 20% and terminal growth columns 3% / 4% / 5%:
+
+CoE 10%:
+- ROE18%: Rp5,318 / Rp5,672 / Rp6,168.
+- ROE19%: Rp5,661 / Rp6,063 / Rp6,625.
+- ROE20%: Rp6,009 / Rp6,459 / Rp7,088.
+
+CoE 11%:
+- ROE18%: Rp4,632 / Rp4,854 / Rp5,150.
+- ROE19%: Rp4,925 / Rp5,180 / Rp5,522.
+- ROE20%: Rp5,221 / Rp5,511 / Rp5,898.
+
+CoE 12%:
+- ROE18%: Rp4,099 / Rp4,241 / Rp4,423.
+- ROE19%: Rp4,353 / Rp4,519 / Rp4,734.
+- ROE20%: Rp4,610 / Rp4,802 / Rp5,048.
+
+Across this broad assumption grid, sensitivity spans approximately Rp4,099–Rp7,088. This wide range demonstrates that CoE and terminal ROE assumptions materially drive value; it should not be collapsed into a single target price without defensible calibration.
+
+### Reverse-implied terminal ROE at Rp6,075
+Under the same five-year fade / 72% explicit payout mechanics, the terminal ROE required to reproduce Rp6,075 is:
+
+| CoE | g=3% | g=4% | g=5% |
+|---|---:|---:|---:|
+| 10% | 20.19% | 19.03% | 17.79% |
+| 11% | 22.81% | 21.67% | 20.47% |
+| 12% | 25.46% | 24.35% | 23.17% |
+
+Interpretation:
+- At CoE11% and g4%, the price requires terminal ROE about21.67%, above the 20.8% starting ROE assumption. That is a demanding condition under a fade-down path.
+- At CoE11% and g5%, required terminal ROE is about20.47%, close to the starting 20.8%, but requires a relatively high perpetual growth assumption.
+- At CoE10%, required terminal ROE is materially lower; at CoE12%, it is materially higher. CoE calibration is therefore a first-order uncertainty.
+- Reverse-implied values are conditional model outputs, not market-derived facts about BBCA's actual future ROE.
+
+### Model integrity checks and limitations
+1. All displayed scenarios satisfy g < CoE; MEQI must reject g >= CoE.
+2. Terminal payout is derived as 1 - g/terminal ROE and is not the same as the 72% explicit-period payout in every scenario.
+3. This simplified sensitivity mechanically grows book value from ROE and payout; it does not reconcile to official forecast OCI, treasury-share transactions, NCI, regulatory capital or risk-weighted asset growth.
+4. Starting BVPS is Sep26 actual, while starting ROE is DBS FY27 forecast; timing/entity/methodology mismatch is deliberate for an initial sensitivity and reduces precision.
+5. Five-year linear fade is a model convention, not a broker-published fade schedule.
+6. CoE 10% / 11% / 12%, terminal ROE 18% / 19% / 20%, and g 3% / 4% / 5% are sensitivity parameters, not verified estimates or probability-weighted outcomes.
+7. No probability weights are assigned. No single fair-value point or investment recommendation is produced.
+
+### Status
+- CONFIRMED: the arithmetic of this explicitly parameterized sensitivity and reverse-implied terminal ROE grid.
+- PARTIAL: use of official Sep26 BVPS and DBS FY27 ROAE as starting anchors; the dates and methodologies are not perfectly aligned.
+- UNVERIFIED: normalized terminal ROE, CoE calibration, perpetual growth, five-year fade path and capital adequacy support.
+- INSUFFICIENT DATA: definitive intrinsic value, probability-weighted fair value, or a complete broker-consistent multi-stage residual-income model.
+
+### MEQI design implications
+The engine should expose every input and calculated annual row (opening BV, ROE, payout, retained earnings, closing BV, residual income, discount factor, PV residual income, terminal ROE, terminal payout, terminal g, CoE and terminal value). It should show reverse-implied ROE alongside forward scenario values, flag mismatched periods/entity bases, and prevent an unverified scenario from being rendered as a confirmed target price.
+
+### Next audit step
+Audit CoE construction and bank-specific risk premium assumptions, including the analyst risk-free-rate inputs and market-implied CoE. Then compare the reverse-implied CoE/ROE frontier with disclosed macro and bank capital evidence. Do not calibrate a point CoE from one broker target alone.
