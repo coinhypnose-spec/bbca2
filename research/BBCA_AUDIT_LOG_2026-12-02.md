@@ -527,3 +527,61 @@ A conventional Gordon-growth DDM using those three annual DPS values and a termi
   - CONFIRMED: the apparent DPR / DPS mismatch disappears when dividend payment timing is aligned to prior-year earnings.
   - Analyst target remains a model output, not independent fair value. No recommendation or entry zone is established by this reproduction.
 
+
+
+## 22. Cross-analyst forecast driver comparison — 2 Dec 2026
+
+### Scope and comparability controls
+Objective: test whether analyst FY27 earnings forecasts are supported by comparable operating assumptions, and identify the differences MEQI should surface rather than averaging incompatible models.
+
+Sources:
+- DBS Vickers, 24 Nov 2026: https://www.dbs.com.sg/treasures-private-client/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/BBCA_IJ_11242026.xml
+- Kiwoom Sekuritas, 2 Nov 2026: https://www.kiwoom.co.id/kid/upload/mr/202611/1793611344290.pdf
+- KB Valbury, 2 Nov 2026: https://kbvalbury.com/cfind/source/files/bbca-9m26-result---261102.pdf
+- KIS / UOB Kay Hian, 25 Nov 2026: https://kh.co.id/en/research/company-id-bank-central-asia-25112026
+
+Important basis warning:
+- The three analyst financial forecast tables are presented as consolidated forecasts to the extent visible in Kiwoom and KB Valbury; DBS labels consolidated loan growth and net profit, while some margin/credit quality data are explicitly bank-only.
+- Report definitions, average-balance conventions and year-end balance definitions may differ. This comparison is directional, not a standardized consensus model.
+- Do not treat bank-only 10M26 actual results as directly identical to consolidated FY26 forecast values.
+
+### FY27 forecast comparison
+
+| Metric | DBS Vickers | Kiwoom | KB Valbury |
+|---|---:|---:|---:|
+| Net profit FY27 | Rp65.1T | Rp64.699T | Rp64.279T |
+| FY27 net profit growth | 7.7% | 6.9% (from FY26F) | 6.8% |
+| Loan growth FY27 | 8.7% | 9.2% | 9.1% |
+| Deposit growth FY27 | 8.5% | 7.9% | 11.8% |
+| NIM FY27 | 5.9% | 5.7% | 5.6% |
+| NII growth FY27 | 8.2% | 8.9% | 5.8% |
+| Provision / CoC signal | Provisions +16.7%; CoC 0.43% vs 0.40% | Provision expense +9.4%; CoC forecast approximately 0.5% | Provision expense -1.2% in FY27 vs FY26F |
+| ROAE FY27 | 20.8% | 20.7% | 24.1% (basis warning remains open) |
+
+Calculation details:
+- Kiwoom FY26F to FY27F: net loans 1,067.858T to 1,165.575T (+9.15%); deposits 1,335.304T to 1,441.158T (+7.93%); NII 88.950T to 96.853T (+8.88%); net profit 60.546T to 64.699T (+6.86%); provision 4.776T to 5.225T (+9.40%).
+- KB Valbury FY26F to FY27F: loans 1,024.415T to 1,117.377T (+9.07%); customer deposits 1,386.359T to 1,549.467T (+11.77%); NII 89.856T to 95.108T (+5.84%); net profit 60.162T to 64.279T (+6.84%); loan-loss provision 4.839T to 4.781T (-1.20%).
+- DBS explicitly forecasts FY27 loan growth 8.7%, deposit growth 8.5%, NII growth 8.2%, net profit growth 7.7%, NIM 5.9%, provisions +16.7%, and CoC 0.43% from 0.40%. DBS FY27 consolidated NPAT is Rp65.1T.
+- KB FY27 NIM 5.6%, versus FY26F 5.5%; Kiwoom 5.7%, versus FY26F 5.6%. DBS's 5.9% is higher; do not assume all three NIM series have identical bank-only/consolidated definitions without full methodology confirmation.
+
+### Interpretation of forecast dispersion
+1. Earnings growth convergence is relatively tight: roughly 6.8%–7.7% for FY27. This is a useful consensus signal, but not an independent forecast.
+2. Loan growth assumptions are also close: 8.7%–9.2%. All three expect a moderation from the 12.6% 9M26 loan growth rate.
+3. Deposit growth assumptions diverge materially: KB +11.8%, DBS +8.5%, Kiwoom +7.9%. KB's forecast implies a more comfortable funding expansion and declining LDR (76.4% FY26F to 74.6% FY27F); Kiwoom's deposits grow slower than loans; DBS forecasts broadly matched loan/deposit growth and LDR around 80%. This is a key model sensitivity, not a trivial forecast difference.
+4. NIM assumptions diverge by up to 30bps: DBS 5.9%, Kiwoom 5.7%, KB 5.6%. Actual October monthly bank-only NIM of 6.0% is encouraging, but it is one month and must not be annualized as a confirmed full-year run-rate.
+5. Credit-cost treatment differs: DBS assumes some normalization (CoC 0.40% to 0.43% and provisions +16.7%); Kiwoom builds provision expense growth around 9%–10%; KB models a small decline in FY27 provision expense. This matters because 10M26 individual provision expense fell 24.5% YoY and supported profit growth. MEQI should explicitly flag earnings sensitivity to a low/normalizing provision base.
+6. KB's FY27 ROAE 24.1% remains unreconciled against its consolidated profit and shareholder equity bridge (Section 20). It must not be treated as directly comparable to DBS 20.8% or Kiwoom 20.7% until entity basis and average-equity denominator are confirmed.
+7. KIS highlights the counter-case: further NIM expansion may be limited by elevated funding costs, competition and cautious SME/commercial repricing; it also sees limited scope for further provisioning-driven earnings growth after the sharp decline in provision charges. KIS target price Rp6,600 is based on 2.5x 2027F P/B after raising CoE by 120bps.
+
+### MEQI test implications
+- CONFIRMED: the forecast tables support a narrow FY27 net-profit growth range of approximately 6.8%–7.7% across DBS, Kiwoom and KB Valbury.
+- CONFIRMED: loan-growth assumptions cluster at approximately 8.7%–9.2%.
+- CONFIRMED: deposit-growth and NIM assumptions show material analyst dispersion; KB deposit growth is notably higher, while DBS NIM is notably higher.
+- PARTIAL: credit-cost forecast dispersion is measurable, but exact CoC comparability is not established across all three reports.
+- UNVERIFIED: full standardization of NIM, CoC, loan/deposit definitions, and ROAE basis across brokers.
+- MEQI should retain each broker's source-specific assumptions, definitions and forecast date; calculate a normalized comparison only after basis alignment. It should not simply average forecast ratios.
+- MEQI should run sensitivities on NIM (at least 5.6% / 5.7% / 5.9%), deposit growth (approximately 8% / 8.5% / 11.8%), and provision normalization, while keeping these as analyst scenario inputs rather than asserting them as outcomes.
+- The FY27 earnings forecast cluster does not independently validate any target price or recommendation. Valuation multiple / CoE selection remains a separate risk layer.
+
+### Next audit step
+Reconcile the forecast drivers with official FY26 full-year results and FY27 management guidance when published. Until then, use October 2026 monthly publication as the latest bank-only actual checkpoint and maintain the distinction between bank-only actuals and consolidated analyst forecasts. Revisit KB ROAE basis and the analyst-specific CoC definitions before constructing any blended forecast.
