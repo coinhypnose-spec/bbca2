@@ -1134,3 +1134,83 @@ Interpretation:
 
 ### Next audit step
 Audit asset quality, provision adequacy, Stage 1/2/3 migration, write-offs, recoveries and coverage. Reconcile bank-only monthly CKPN / impairment with consolidated quarterly disclosures before normalizing cost of credit.
+
+
+## 32. Asset quality, staging migration and ECL coverage audit — 2 Dec 2026
+
+### Scope and basis
+This section uses the official consolidated 9M26 interim financial report for IFRS 9 loan staging movements, and separately labels bank-only regulatory/asset-quality ratios from BCA's 9M26 analyst presentation and financial-ratio schedule. Do not treat consolidated stage balances and bank-only NPL ratios as one identical perimeter.
+
+### Consolidated loan staging — 9M26
+From the consolidated interim report, gross loans by stage (Rp T):
+- Dec25: Stage 1 934.456; Stage 2 19.583; Stage 3 16.194; total 970.233.
+- Sep26: Stage 1 999.730; Stage 2 21.077; Stage 3 18.636; total 1,039.443.
+- Total gross loans increased 7.13% YtD.
+- Stage 2 increased 7.63% YtD, broadly in line with total gross loans.
+- Stage 3 increased 15.08% YtD, more than twice the total loan growth rate.
+- Stage 3 share of gross loans rose from approximately 1.67% to 1.79%; Stage 2 share was approximately 2.02% at both dates.
+
+Stage 3 movements during 9M26 (Rp T):
+- Transfers into Stage 3: Rp10.629T.
+- Transfers out of Stage 3: Rp2.331T to Stage 2 and Rp1.177T to Stage 1.
+- Net changes in exposure: -Rp2.155T.
+- Write-offs: Rp2.592T.
+- FX difference: +Rp0.069T.
+- These movements reconcile the Stage 3 balance from Rp16.194T to Rp18.636T, subject to rounding.
+Interpretation: the Stage 3 increase is not simply new defaults; it reflects gross inflows, cures/transfers out, exposure changes, write-offs and FX. Gross inflows of Rp10.629T are material and need cohort/segment analysis.
+
+### ECL allowance movement and coverage
+Consolidated loan impairment allowance (Rp T):
+- Total loan allowance: Rp29.752T Dec25 to Rp30.897T Sep26 (+3.85%).
+- Stage 3 allowance: Rp9.757T to Rp11.046T (+13.21%).
+- Stage 3 allowance / Stage 3 gross loans: approximately 60.25% to 59.27% (analyst-derived).
+- Total loan allowance / total gross loans: approximately 3.07% to 2.97%, consistent with the 3.0% ECL-to-total-loans metric shown in BCA's bank-only presentation, but the perimeter is not identical.
+- Total consolidated loan allowance / Stage 3 gross loans at Sep26 is approximately 165.8%, close to but not the same as the bank-only NPL coverage ratio 167.5%. Do not equate these without exact perimeter and numerator definitions.
+
+Interpretation:
+1. Overall allowance grew more slowly than gross loans; the allowance-to-loan ratio declined.
+2. Stage 3 allowance grew more slowly than Stage 3 gross balances; specific Stage 3 allowance ratio declined by about 0.98 percentage point.
+3. Total coverage can remain high because Stage 1 and Stage 2 ECL are included. High total coverage does not remove the need to inspect Stage 3-specific allowance, collateral, recoveries and write-off policy.
+4. The data do not establish under-provisioning. ECL depends on probability-weighted forward-looking scenarios, collateral, LGD, PD, cure rates and model overlays; more detailed segment-level disclosure is required.
+
+### Bank-only regulatory asset-quality ratios — 9M26
+BCA's official 9M26 presentation reports:
+- Gross NPL 1.8% vs 2.1% 9M25.
+- NPL coverage 167.5% vs 166.6%.
+- LAR 4.6% vs 5.5%.
+- LAR coverage including off-balance sheet 71.2% vs 69.5%.
+- ECL / total loans 3.0% vs 3.4%.
+- Gross CoC 0.4% vs 0.5%; CoC after recovery 0.3% vs 0.4%.
+- NIM 5.4% vs 5.8%; risk-adjusted NIM 5.1% vs 5.4%.
+- CAR 27.5% vs 29.9%.
+- LDR 79.8% vs 75.6%; RIM 82.5% vs 79.7%.
+These are bank-only ratios. The consolidated corporate presentation separately shows consolidated LAR Rp48.4T and ratio 4.6% at Sep26; consolidated NPL Rp18.7T and ratio 1.8%.
+
+### Risk interpretation
+- Positive: bank-only NPL and LAR ratios improved YoY; NPL coverage and LAR coverage improved; Stage 2 share remained broadly stable; gross CoC and after-recovery CoC declined.
+- Caution: consolidated Stage 3 gross loans rose 15.1% YtD, faster than total loans; Stage 3-specific allowance ratio declined modestly; gross Stage 3 inflows were Rp10.629T.
+- Caution: NIM fell 40bp YoY and risk-adjusted NIM fell 30bp; reported earnings growth also benefited from lower provisions (Section 31).
+- Conclusion: headline asset-quality metrics are improving, but Stage 3 migration and specific coverage require monitoring. Evidence does not justify either a severe deterioration conclusion or an assumption that low credit costs are permanently sustainable.
+
+### Status
+- CONFIRMED: consolidated Stage 1/2/3 balances, movements, write-offs and allowance balances in 9M26 interim report.
+- CONFIRMED: bank-only NPL, NPL coverage, LAR, LAR coverage, ECL ratio, CoC, NIM, CAR and liquidity metrics in official BCA presentation.
+- PARTIAL: interpretation of Stage 3 migration and coverage; segment-level forward-looking ECL assumptions and perimeter reconciliation remain incomplete.
+- UNVERIFIED: normalized through-cycle credit cost, Stage 3 cohort loss emergence, cure/redefault rates and adequacy of Stage 3-specific allowance.
+- INSUFFICIENT DATA: a definitive through-cycle credit-loss assumption or provision adequacy opinion.
+
+### MEQI controls
+1. Store consolidated staging balances and bank-only regulatory ratios as separate perimeter records.
+2. Reconcile Stage 1/2/3 gross loan movement: opening, inflows, transfers, cures, exposure changes, write-offs, FX and closing.
+3. Store ECL by stage and compare stage-specific allowance ratios, not only total coverage.
+4. Track gross Stage 3 inflow, cures, redefaults, write-offs and recoveries by origination cohort / segment.
+5. Normalize credit cost over a cycle; do not extrapolate the latest low CoC.
+6. Trigger review if Stage 3 growth persistently exceeds loan growth or Stage 3 allowance coverage falls, even when NPL ratio improves.
+
+### Sources
+- BCA consolidated interim financial report, 30 Sep 2026 (loan staging and ECL movements): https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-financial-report-september-2026.pdf
+- BCA 9M26 analyst presentation (bank-only key ratios): https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-presentasi-perusahaan.pdf
+- BCA consolidated corporate presentation (consolidated LAR/NPL): https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-corporate-presentation.pdf
+
+### Next audit step
+Audit capital adequacy, liquidity, risk-weighted asset growth and dividend capacity. Reconcile CAR decline, retained earnings, dividends and treasury-share purchases; test whether forecast asset growth and payout can coexist with robust capital buffers.
