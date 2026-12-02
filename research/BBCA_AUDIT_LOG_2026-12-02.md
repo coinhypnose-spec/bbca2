@@ -201,6 +201,9 @@ Selected line items (Rp T):
 - October NPL / LAR / staging: INSUFFICIENT DATA.
 - Macro / sector context through Oct-26 and BI policy through Nov-26: CONFIRMED.\n- October monthly NIM rebound to 6.0%: PARTIAL / DBS analyst estimate, not official BCA monthly disclosure.
 - 10M25 individual net profit and TTM net profit arithmetic: CONFIRMED.\n- TTM EPS: PARTIAL / indicative range pending exact 12-month weighted-average share count.\n- October individual BVPS: CALCULATED from official equity and derived shares outstanding.\n- PER/PBV: PARTIAL / indicative at last confirmed 1 Dec close, not confirmed 2 Dec close.
+- External analyst targets (DBS Rp7,300; Korea Investment Rp6,600; both dated 25 Nov 2026): PARTIAL / analyst opinions, not issuer guidance.
+- Simplified justified-PBV scenarios Rp4,110–Rp7,484: PARTIAL / explicit sensitivity only, mixed reporting basis; not a formal fair-value range.
+- Fully consistent bank-only multi-stage residual-income valuation: INSUFFICIENT DATA.
 
 ## Next actions
 1. Reconcile bank-only versus consolidated forecasts and obtain forecast balance-sheet/equity, payout and ROE assumptions to replace the mixed-basis justified-PBV sensitivity.
