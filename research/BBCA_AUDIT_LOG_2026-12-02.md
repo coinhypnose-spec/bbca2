@@ -1057,3 +1057,80 @@ A coherent local-currency framework must avoid mixing an unadjusted sovereign yi
 
 ### Next audit step
 Proceed to normalized earnings / sustainable ROE quality: separate bank-only actuals from consolidated analyst forecasts; test earnings mix, NIM, fees, operating cost, credit cost and capital return. Do not set a point CoE until the input-convention audit is complete.
+
+
+## 31. Earnings quality and normalized ROE — operating-profit bridge — 2 Dec 2026
+
+### Scope and entity-basis discipline
+This section keeps the October monthly individual/bank-only disclosure separate from 9M26 consolidated actuals. The October monthly publication is unaudited and individual-only; the 9M26 company presentation and interim report provide consolidated data. Do not add or splice these series into one continuous consolidated forecast.
+
+### October 2026 bank-only / individual actuals (10M26 cumulative)
+Official BCA October monthly financial publication (individual, unaudited):
+- Net interest income: Rp68.075T, +2.41% YoY.
+- Interest income: Rp79.374T, +3.40% YoY.
+- Interest expense: Rp11.298T, +9.85% YoY.
+- Loan impairment expense: Rp2.356T, down 24.52% YoY.
+- Operating profit: Rp62.070T.
+- Derived PPOP = operating profit + loan impairment expense = Rp64.426T.
+- 10M25 derived PPOP = Rp59.643T + Rp3.122T = Rp62.765T; derived PPOP growth approximately 2.65%.
+- Net profit: Rp50.379T, +4.40% YoY (from 10M25 Rp48.257T).
+- Interest expense growth materially exceeded interest income growth, limiting NII expansion despite strong loan growth.
+- Fee income in the individual monthly series was Rp16.906T, +6.38% YoY (previously extracted in Sections 1–5). Personnel expense Rp13.544T (+1.28%), promotion expense Rp1.110T (+15.67%), other expense Rp12.517T (+5.79%).
+
+Mechanical bridge diagnostics:
+- PPOP increase: approximately Rp1.662T.
+- Reduction in impairment expense: approximately Rp0.765T.
+- Operating-profit increase: approximately Rp2.427T.
+- Net-profit increase: approximately Rp2.123T.
+These differences are arithmetic, not a full tax / non-operating / minority-interest earnings bridge. The reduction in impairment supported profit growth, but the exact after-tax contribution is not isolated in the monthly summary.
+
+### 9M26 consolidated actuals — company presentation
+Official BCA 9M26 analyst presentation:
+- Operating income Rp85.3T vs Rp82.9T, +2.9%.
+- NII Rp64.9T vs Rp64.1T, +1.2%.
+- Non-interest income Rp20.1T vs Rp18.7T, +7.6%.
+- Fees and commissions Rp16.6T vs Rp15.1T, +9.9%.
+- Trading income Rp3.0T vs Rp2.8T, +8.2%.
+- Operating expenses Rp26.8T vs Rp25.8T, +3.7%.
+- Manpower expense Rp13.4T vs Rp13.5T, -0.9%.
+- G&A Rp13.4T vs Rp12.4T, +8.7%.
+- PPOP Rp58.5T vs Rp57.1T, +2.5%.
+- Provision including loan recovery Rp2.5T vs Rp3.4T, -25.6%.
+- Net profit Rp45.2T vs Rp43.4T, +4.2%.
+
+Interpretation:
+1. Core pre-provision earnings are growing, but only low-single-digit (2.5% consolidated; derived 2.65% individual 10M). This is materially slower than credit growth around 12.5%.
+2. NII is subdued (+1.2% consolidated 9M; +2.4% individual 10M), while fee/non-interest income is growing faster (+7.6% consolidated non-interest income; fees +9.9%). Earnings mix is diversifying, but trading income is a market-sensitive component and should not be treated as recurring fee income.
+3. Operating expenses grew 3.7%, faster than operating income 2.9%; this indicates modest negative operating leverage at the consolidated 9M level. G&A +8.7% is a monitoring item; manpower expense declined slightly.
+4. Lower provisions/recoveries contributed to net-profit growth exceeding PPOP growth. This is positive for near-term reported earnings but less reliable as a perpetual growth driver than core operating income.
+5. October bank-only monthly NIM rebound to 6.0% and cumulative NIM 5.6% are DBS estimates/analysis, not figures from the official October monthly balance sheet. DBS says cumulative NIM remained 35bp lower YoY; its FY27 forecast 5.9% is analyst forecast, not actual.
+6. Fee growth supports earnings resilience, but further work is required to split recurring transaction/payment fees from market-related trading, insurance and other income.
+
+### Sustainable ROE implications
+- A single-year reported ROE should not be used as terminal ROE without normalizing earnings for provisions, NIM cycle, non-interest income mix and capital.
+- 9M26 consolidated PPOP growth of 2.5% against credit growth around 12.5% suggests operating leverage and margin recovery are important to forecast delivery.
+- Lower credit cost (-25.6% consolidated provision including recovery) is a meaningful contributor to earnings momentum. A normalized model should stress credit costs back toward a through-cycle level rather than extrapolate the lowest observed cost.
+- The official 9M26 capital and equity bridge from Section 25 remains the anchor for actual ROE; forecast ROAE from brokers remains separate and not yet reconciled.
+
+### Status
+- CONFIRMED: October monthly report is individual/unaudited; the 10M26 individual earnings figures and derived PPOP bridge reproduce from reported values.
+- CONFIRMED: 9M26 consolidated operating income, expense, PPOP, provision and net profit growth from BCA's official analyst presentation.
+- PARTIAL: earnings growth quality interpretation; exact after-tax provision contribution and recurring vs market-sensitive non-interest income split need more detail.
+- UNVERIFIED: normalized through-cycle credit cost, terminal NIM, sustainable fee growth and normalized ROE.
+- INSUFFICIENT DATA: final sustainable ROE point estimate.
+
+### MEQI controls
+1. Keep bank-only and consolidated financial series in distinct entity-basis dimensions.
+2. Decompose earnings into NII, recurring fees, trading/market income, insurance/other, operating expense, impairment/provision and tax.
+3. Calculate PPOP before provision and net profit after provision separately.
+4. Flag when profit growth is materially faster than PPOP because of provision normalization or recoveries.
+5. Normalize credit costs across a cycle; do not extrapolate a single benign period.
+6. Estimate sustainable ROE from normalized net income over average parent equity, with OCI and capital changes visible.
+
+### Sources
+- BCA October 2026 monthly individual report: https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-ind.pdf
+- BCA 9M26 analyst presentation: https://pustaka.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-presentasi-perusahaan.pdf
+- DBS 10M26 research update: https://www.dbs.com.sg/private-banking/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/BBCA_IJ_11152026.xml
+
+### Next audit step
+Audit asset quality, provision adequacy, Stage 1/2/3 migration, write-offs, recoveries and coverage. Reconcile bank-only monthly CKPN / impairment with consolidated quarterly disclosures before normalizing cost of credit.
