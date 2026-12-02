@@ -359,3 +359,31 @@ https://www.bca.co.id/en/tentang-bca/hubungan-investor/laporan-presentasi/lapora
 - Reproduced DBS target-model value around Rp7,316: CALCULATED / THIRD-PARTY MODEL REPRODUCTION, not independent fair value.
 - Consistent valuation framework now uses FY27F consolidated BVPS for analyst-target comparisons. Do not mix it with October individual BVPS from earlier sections.
 
+
+
+## 18. Dividend return and GGM assumption consistency check — 2 Dec 2026
+
+### Mechanical dividend-return calculation
+Using DBS's 24 Nov 2026 FY27F assumptions:
+- FY27F payout ratio: 72%.
+- FY27F DPS: approximately Rp380 (DBS estimate).
+- Last confirmed market close: Rp6,075 on 1 Dec 2026.
+- Indicative forward dividend yield from that price: 380 / 6,075 = 6.26%.
+- DBS target-price upside from Rp6,075 to Rp7,300: 20.16% price return, excluding dividends.
+- Simple sum of target-price upside plus one forecast DPS yield: approximately 26.4% gross total return, before tax, timing, reinvestment and any change in price. This is an illustrative one-period combination, not a guaranteed return or a time-normalized annual return.
+- Korea Investment target Rp6,600 implies 8.64% price upside from Rp6,075, excluding dividends. Do not add DBS DPS to KIS target as if the two forecasts were one integrated model.
+
+### GGM sustainable-growth consistency
+- DBS GGM inputs: ROE 20.8%, payout 72%, long-term growth 3.0%, CoE 9.4%.
+- Simple sustainable-growth identity using the stated ROE and retention ratio: 20.8% × (1 - 72%) = 5.824%.
+- This mechanically implied 5.82% is above DBS's 3.0% long-term growth assumption.
+- This is not necessarily a mathematical error: analyst long-term growth may be constrained by capital requirements, changing ROE, payout normalization, regulatory capital, balance-sheet mix or a multi-stage transition. However, the published simplified GGM inputs do not by themselves explain the difference.
+- Status: PARTIAL / MODEL-CONSISTENCY QUESTION. Do not replace DBS's stated 3.0% growth with 5.82% automatically; obtain clarification or a full forecast model before treating the GGM as fully independently reproducible.
+- If ROE 20.8%, CoE 9.4%, and growth 5.824% were all applied mechanically, justified PBV would be (20.8%-5.824%)/(9.4%-5.824%) = approximately 4.19x. This illustrates how sensitive the formula is to the growth assumption and why payout/growth assumptions must be reconciled, not mixed casually.
+
+### Interpretation and decision use
+- Dividend yield near 6.3% at Rp6,075 is an analyst forecast, not a confirmed declared dividend.
+- The dividend component can support a total-return case, but it does not remove valuation or capital-allocation risk.
+- The DBS target remains a third-party model output; the GGM arithmetic matches the stated inputs, but the long-run growth / payout consistency requires further clarification.
+- Do not issue a buy recommendation solely because the sum of analyst target upside and forecast dividend yield appears attractive.
+
