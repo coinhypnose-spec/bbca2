@@ -735,3 +735,93 @@ A complete residual-income valuation is NOT yet calculated in this section. It r
 
 ### Next audit step
 Reconstruct each analyst's FY26-FY28 consolidated equity roll-forward, explicitly mapping opening book value, net income, cash dividends, treasury shares and other comprehensive income. Use the reconciled 9M26 official consolidated equity statement as the historical anchor. Then run a residual-income cross-check only for forecast series whose book-value and payout bridges reconcile.
+
+
+## 26. Analyst forecast equity roll-forward audit — Kiwoom, KB Valbury and DBS — 2 Dec 2026
+
+### Objective
+Test whether forecast net income, dividend payout / DPS, and forecast equity / BVPS form a coherent equity roll-forward. The test uses only published forecast figures already extracted in Sections 19–22. It does not infer missing OCI, buybacks or share-count changes as facts.
+
+### Kiwoom consolidated forecast — FY26F to FY28F
+Inputs from Kiwoom report:
+- Total equity: FY26F Rp301.509T; FY27F Rp323.446T; FY28F Rp348.083T.
+- Net income: FY26F Rp60.546T; FY27F Rp64.699T; FY28F Rp70.251T.
+- DPS: FY26F Rp327.9; FY27F Rp345.0; FY28F Rp368.7.
+- Approximate shares used in the report: 122.84bn.
+- DPR: 70% for FY26F–FY28F. Dividend timing is lagged: DPS in a given fiscal-year column approximately reflects 70% of the prior year's earnings, as reconciled in Section 21.
+
+Calculated dividend amounts using DPS × 122.84bn shares:
+- FY26F DPS Rp327.9 implies dividends Rp40.279T.
+- FY27F DPS Rp345.0 implies dividends Rp42.380T.
+- FY28F DPS Rp368.7 implies dividends Rp45.291T.
+
+Roll-forward diagnostics:
+- FY27 equity increase = 323.446 - 301.509 = Rp21.937T.
+- FY27 net income less dividend implied by FY27 DPS = 64.699 - 42.380 = Rp22.319T.
+- Difference (equity increase less net income after dividend) = -Rp0.382T.
+- FY28 equity increase = 348.083 - 323.446 = Rp24.637T.
+- FY28 net income less dividend implied by FY28 DPS = 70.251 - 45.291 = Rp24.960T.
+- Difference = -Rp0.323T.
+- Implied FY26 opening equity using FY26 net income less FY26 DPS dividend = 301.509 - (60.546 - 40.279) = Rp281.242T. This is close to reported FY25 consolidated total equity Rp281.688T (including NCI) and parent equity Rp281.466T, but it is not an exact entity-basis match.
+
+Interpretation:
+- Kiwoom's FY27 and FY28 equity movements are broadly close to net income less lag-aligned dividends; residuals are approximately Rp0.32T–0.38T per year.
+- These residuals may reflect OCI, treasury-share movement, NCI, dividend timing, share-count assumptions or rounding. The report's summarized forecast tables do not establish the cause.
+- Status: PARTIAL. The equity bridge is close and arithmetically plausible, but not fully reconciled to OCI/buyback/NCI and exact dividend declaration/payment timing.
+
+### KB Valbury consolidated forecast — FY26F to FY27F
+Inputs from KB Valbury report:
+- Shareholder equity FY26F Rp303.903T; FY27F Rp321.352T.
+- FY27F net profit Rp64.279T.
+- Retained earnings FY26F Rp284.422T; FY27F Rp301.869T.
+- FY27F ROAE shown 24.1%, with entity/denominator basis unresolved in Section 20.
+
+Calculated:
+- Shareholder-equity increase = Rp17.449T.
+- Retained-earnings increase = Rp17.447T.
+- Difference = Rp0.002T, effectively matching within rounding.
+- If retained-earnings increase is provisionally treated as current-year profit retained, implied retention = 17.447 / 64.279 = approximately 27.14%; implied payout approximately 72.86%. This remains an approximation because other retained-earnings adjustments may exist.
+- Average FY26F/FY27F shareholder equity = Rp312.628T; FY27F net profit / average equity = approximately 20.56%, not the reported 24.1% ROAE.
+- The 24.1% denominator/basis mismatch remains unresolved; a close equity roll-forward does not resolve the ROAE issue.
+
+Interpretation:
+- CONFIRMED: forecast shareholder-equity increase and retained-earnings increase are almost identical.
+- PARTIAL: implied payout can be inferred from retained-earnings movement, but exact dividend cash-flow and OCI/buyback treatment is not shown.
+- UNVERIFIED: printed 24.1% ROAE basis and comparability with consolidated forecast net profit/equity.
+
+### DBS Vickers consolidated forecast — FY27F
+Inputs from DBS:
+- FY27F net profit Rp65.148T; ROAE 20.8%; payout 72%; DPS approximately Rp380; BVPS Rp2,631.
+- Forecast retained earnings = 28% × Rp65.148T = Rp18.241T.
+- Dividend estimate = 72% × Rp65.148T = Rp46.907T.
+- Net profit / ROAE implies average equity Rp313.212T.
+- BVPS × 122.8623bn weighted-average share reference gives indicative equity scale Rp323.251T.
+- Subtracting retained earnings from that indicative ending equity gives rough opening equity Rp305.009T; simple average of rough opening and ending equity is Rp314.130T, close to ROAE-implied average equity Rp313.212T.
+- This is a rough compatibility check only. Weighted-average shares are not necessarily FY27 period-end shares, and OCI, treasury shares, NCI, dividend timing and other equity movements are not fully bridged.
+
+Interpretation:
+- PARTIAL: DBS FY27 earnings, payout, BVPS and ROAE are broadly arithmetically compatible at a rough level.
+- UNVERIFIED: exact forecast equity roll-forward and terminal growth transition. The published report does not disclose the full multi-year equity bridge.
+
+### Cross-analyst conclusion
+1. Kiwoom: FY27–FY28 equity growth is close to net income less lag-aligned dividends, with unexplained residuals below Rp0.4T per year.
+2. KB Valbury: retained-earnings growth and shareholder-equity growth match almost exactly, but the 24.1% ROAE denominator still does not reconcile to consolidated net profit and average forecast equity.
+3. DBS: FY27 profit/payout/BVPS/ROAE pass a rough arithmetic compatibility check, but no exact full equity bridge is disclosed.
+4. These are internal forecast consistency tests, not evidence that forecast earnings or dividends will occur. The three broker models are not fully standardized and should not be combined into a single synthetic equity series.
+
+### Residual income model gate
+- Kiwoom and KB have enough disclosed data for partial one-/multi-year bridge diagnostics, but not enough for a fully verified residual-income model including annual opening book value, net income attributable to parent, cash dividends, buybacks, OCI/NCI and terminal value on a consistent basis.
+- DBS provides only a rough FY27 bridge in the extracted report; exact annual opening/closing equity sequence is not established.
+- Therefore a bank-specific residual-income fair value remains INSUFFICIENT DATA. Do not calculate a terminal value by silently setting missing OCI/buyback/terminal ROE assumptions to zero.
+- Next valid step: obtain full detailed forecast balance-sheet and cash-flow schedules / dividend assumptions from each analyst report or use official consolidated actuals plus an explicitly parameterized MEQI forecast bridge. Preserve missing items as unresolved fields.
+
+### MEQI test implications and status
+- CONFIRMED: Kiwoom dividend arithmetic and FY27/FY28 equity movement calculations reproduce from published forecast values and disclosed share reference.
+- PARTIAL: Kiwoom forecast equity bridge is close but has unexplained residuals; DBS bridge is only approximate.
+- CONFIRMED: KB forecast shareholder-equity and retained-earnings increases differ by only Rp0.002T.
+- UNVERIFIED: KB 24.1% ROAE entity/denominator basis.
+- INSUFFICIENT DATA: a complete residual-income fair value and probability-weighted intrinsic value.
+- MEQI should implement a forecast bridge validator with explicit fields for opening equity, net income attributable to parent, dividends declared/paid, buybacks/treasury shares, OCI, NCI, other movements, closing equity, share count, BVPS and residual. A residual above a configurable materiality threshold should trigger PARTIAL / REVIEW_REQUIRED, not silent balancing.
+
+### Next audit step
+Do not force a residual-income valuation yet. First source full analyst forecast balance sheets and cash-flow schedules where available, clarify KB ROAE basis, and establish a documented terminal ROE / CoE / growth transition. If the full bridge remains unavailable, use residual income only as a bounded sensitivity exercise with explicitly disclosed assumptions and no false precision.
