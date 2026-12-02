@@ -1408,3 +1408,76 @@ Section 29's residual-income grid spans Rp4,099–Rp7,088 across CoE10%–12%, t
 
 ### Next audit step
 Prepare the final MEQI BBCA audit scorecard, classify all workstreams by status, list remaining evidence blockers, decide whether the research-only BBCA case is sufficiently complete to hand off, and define what the model has and has not demonstrated.
+
+
+## 36. BBCA MEQI pilot — final audit scorecard and handoff decision — 2 Dec 2026
+
+### Audit objective and closure decision
+Objective: test whether the MEQI research workflow can collect and distinguish evidence, reconcile financial statements and broker forecasts, identify model inconsistencies, produce transparent valuation sensitivities and preserve an auditable trail for BBCA.
+
+Decision: **RESEARCH AUDIT CLOSED WITH EXPLICIT BLOCKERS.** The BBCA case is sufficiently developed to hand off and move to another company / task. This is not a claim that every BBCA uncertainty is resolved, not a definitive intrinsic-value opinion, and not an investment recommendation. The research process is closed at the current evidence cut-off; monitoring and future-period updates are separate tasks.
+
+### Final workstream scorecard
+
+| Workstream | Status | Closure finding |
+|---|---|---|
+| Source collection and evidence classification | CONFIRMED / PARTIAL | Official BCA monthly and quarterly disclosures, company presentations, macro sources and broker reports were captured; some secondary assumptions and broker model details remain incomplete. |
+| Actual financial baseline | CONFIRMED | Oct26 bank-only unaudited and Sep26 consolidated actuals are separately identified; latest monthly report available at audit cut-off was October. |
+| Earnings quality / normalized ROE | PARTIAL | PPOP, NII, fee, expense and provision movements were reconstructed; normalized through-cycle NIM, CoC and sustainable ROE remain unverified. |
+| Forecast arithmetic / equity bridge | PARTIAL | Kiwoom, KB Valbury and DBS forecast roll-forwards were tested; residuals and entity/denominator differences remain. |
+| Asset quality / ECL | PARTIAL | NPL/LAR and Stage 1/2/3 flows and allowances were reconstructed; Stage 3 cohort loss emergence and forward-looking ECL adequacy remain unresolved. |
+| Capital and liquidity | CONFIRMED actuals / PARTIAL forward view | Actual CAR/CET1/RWA and LCR/NSFR/LDR/RIM metrics were checked; future RWA density, capital buffer targets and payout capacity are not fully forecast. |
+| Cost of equity | PARTIAL | Broker CoE arithmetic and reverse-GGM market-implied CoE were reproduced; synchronized risk-free rate, ERP and beta methodology are not established. |
+| Valuation methods | PARTIAL | Justified PBV, GGM, DDM and residual-income sensitivities were tested; no defensible single intrinsic value is established. |
+| Stress testing | PARTIAL | Mechanical rate, CoC, expense, RWA and payout stresses were calculated; integrated after-tax and regulatory-capital transmission remains incomplete. |
+| MEQI predictive validation | INSUFFICIENT DATA | One issuer case tests workflow logic only. No out-of-sample forecast/target-price tracking or multi-company generalization has been demonstrated. |
+| Audit trail / reproducibility | CONFIRMED | Dated Sections 1–36 are preserved in the same GitHub audit file; concise checkpoints were appended to the same Notion pilot page and read back after updates. |
+
+### Core BBCA findings at the evidence cut-off
+1. Latest confirmed share-price reference is Rp6,075 closing 1 Dec 2026. A confirmed 2 Dec closing price was not available at the time of this audit.
+2. 10M26 individual net profit was Rp50.379T (+4.4% YoY), while derived PPOP grew about 2.65%; consolidated 9M26 PPOP grew 2.5% and net profit 4.2%. Lower provisions supported earnings growth.
+3. Bank-only NPL and LAR ratios improved YoY, but consolidated Stage 3 gross loans grew 15.1% YtD versus total gross loans 7.1%; Stage 3-specific allowance ratio declined modestly.
+4. Capital ratios remain high, but consolidated RWA expanded 11.86% while CET1 capital grew 2.24%, compressing CET1 and CAR ratios.
+5. DBS target valuation is internally consistent with its stated 9.4% CoE. Reverse-GGM at Rp6,075 using DBS FY27 ROAE/BVPS/g assumptions implies CoE around 10.71%.
+6. Analyst targets range Rp6,600–Rp9,480, median Rp7,225; KB Valbury is a clear high-side outlier with unresolved ROAE basis.
+7. Residual-income sensitivities span approximately Rp4,099–Rp7,088 under the specified assumptions. This is an assumption grid, not a confidence interval or final fair value.
+8. No probability-weighted value, single target price or BUY/SELL decision is issued.
+
+### Remaining evidence blockers — retain as open, do not silently fill
+- A confirmed 2 Dec 2026 closing price and subsequent November/December 2026 monthly financial disclosure.
+- Full detailed analyst forecast balance sheets, cash flows, dividend timing and exact equity roll-forwards.
+- KB Valbury's ROAE denominator/entity basis.
+- Synchronized IDR risk-free rate, sovereign spread adjustment, mature ERP, Indonesia CRP and BBCA beta metadata.
+- Segment-level Stage 3 cohorts, inflows/cures/redefaults, collateral/LGD, PD assumptions and forward-looking ECL overlays.
+- Through-cycle NIM, credit cost, fee growth, operating leverage and normalized sustainable ROE.
+- Forward RWA by credit/market/operational risk, CET1 deductions, regulatory buffers, management capital target and payout capacity.
+- Subsequent realized analyst forecasts/target prices needed to measure predictive accuracy.
+
+### MEQI acceptance criteria demonstrated by this case
+- Evidence and assumption separation; explicit source date, entity perimeter, period, unit and status.
+- No conflation of bank-only actuals with consolidated actuals/forecasts.
+- Arithmetic reconstruction of published analyst valuation and forecast bridges.
+- Explicit reconciliation of actual parent equity through comprehensive income, dividends and treasury shares.
+- Detection of forecast residuals, unexplained ROAE basis and terminal-growth/CoE convention risks.
+- Reproducible scenario valuation, reverse-implied ROE/CoE and mechanical stress calculations.
+- Preservation of historical errors and dated corrections rather than silent rewriting.
+- Explicit INSUFFICIENT DATA output when the evidence does not support a point estimate.
+
+### What this pilot has NOT demonstrated
+- Forecast accuracy, stock-return prediction, target-price hit rate or alpha generation.
+- Generalization across banks, sectors, market regimes or other countries.
+- A calibrated probability model for ROE, CoE, terminal growth or credit costs.
+- A fully integrated bank regulatory-capital and residual-income forecasting engine.
+- An independently validated investment recommendation.
+
+### Handoff package and next-project readiness
+- Primary audit record: https://github.com/coinhypnose-spec/bbca2/blob/main/research/BBCA_AUDIT_LOG_2026-12-02.md
+- Same Notion pilot page: NEXUS RADAR — Independent Rebuild (NEXUS-RADAR-GPT), page id 4298fe26-0f28-812d-a3a4-c175e8437cbb.
+- Audit log contains the full dated calculations, source references, interpretations, corrections and next actions. Do not create a second BBCA ledger.
+- For the next issuer, reuse the MEQI controls established here, but start with a fresh issuer-specific evidence ledger and do not copy BBCA-specific assumptions.
+
+### Final status
+- BBCA research workflow pilot: **CLOSED — HANDOFF READY**.
+- BBCA normalized sustainable ROE / definitive fair value: **INSUFFICIENT DATA**.
+- MEQI model predictive capability: **UNVERIFIED / INSUFFICIENT DATA** pending out-of-sample backtesting.
+- Investment decision: **NOT ISSUED**.
