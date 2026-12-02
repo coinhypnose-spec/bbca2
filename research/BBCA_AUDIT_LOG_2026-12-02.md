@@ -169,6 +169,14 @@ Selected line items (Rp T):
 - Sum of personnel, promotion and other expenses: Rp26.163 T -> Rp27.170 T (+3.85%); analyst-calculated sum.
 - Interpretation: fee income growth is a healthier recurring support than relying only on trading / asset-sale gains. But gains from asset sales and realised derivatives also contributed materially; fair-value/FX lines turned negative and dividend income fell. Operating expenses grew faster than fee income, so operating leverage remains limited. The aggregate non-interest sum includes volatile items and must not be described as pure recurring fee income.
 
+
+
+## 14. Valuation governance correction
+- The earlier conversational fair-value band Rp6,250–6,750 was based on illustrative PER/PBV multiples (13–14x and 2.75–3.00x), without a documented forecast model or calibrated cost of equity / terminal growth. It must therefore be treated as an illustrative sensitivity only, NOT as a validated fair value or formal target price.
+- Current defensible market-multiple snapshot is limited to indicative individual-basis PER 12.60x–12.65x and PBV 2.68x at Rp6,075 (last confirmed close 1 Dec 2026).
+- A bank valuation should be finalized using a transparent residual-income / justified-PBV framework or a clearly sourced analyst forecast, with explicit sustainable ROE, cost of equity, long-run growth, payout, and reporting basis.
+- Until those inputs are calibrated and evidenced, fair value and entry zones remain PARTIAL / INSUFFICIENT DATA. Do not present the prior Rp6,250–6,750 range as the final fair value.
+
 ## Important data limitations
 - October monthly report is individual and does not supply full October NPL/LAR/staging ratios.
 - October NPL, LAR, NPL coverage, LAR coverage and stage migration remain INSUFFICIENT DATA.
