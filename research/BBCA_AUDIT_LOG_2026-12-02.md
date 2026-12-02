@@ -208,7 +208,7 @@ Selected line items (Rp T):
 ## Next actions
 1. Reconcile bank-only versus consolidated forecasts and obtain forecast balance-sheet/equity, payout and ROE assumptions to replace the mixed-basis justified-PBV sensitivity.
 2. Seek the underlying valuation assumptions/methodology for DBS Rp7,300 and Korea Investment Rp6,600; keep both as analyst targets only.
-3. Obtain and audit the November 2026 BCA monthly publication when released; verify whether October's estimated monthly NIM rebound persists.
+3. Recheck BCA's official monthly-report listing for November publication; it was not listed as of the 2 Dec 2026 audit.
 4. Refresh price, PER and PBV from a confirmed IDX closing price; the latest confirmed close in this audit remains 1 Dec 2026 at Rp6,075.
 5. Keep CKPN / credit quality and the MSCI foreign-flow risk under review; do not convert scenario outputs into a formal entry zone.
 
@@ -297,4 +297,65 @@ Illustrative scenario assumptions and outputs:
 - PARTIAL: simplified justified-PBV sensitivity spans Rp4,110–Rp7,484 using explicit assumptions and October individual BVPS. Range is wide and basis-mixed.
 - INSUFFICIENT DATA: a fully consistent BBCA bank-only multi-stage residual-income valuation with forecast equity/book value, sustainable ROE, payout and cost of equity sourced on one reporting basis.
 - Current decision: do not publish a single fair value or formal entry zone yet. A valuation range can be presented only as scenario sensitivity with assumptions clearly visible.
+
+
+
+## 17. Valuation methodology reconciliation and correction — 2 Dec 2026
+
+### Primary analyst model details now verified
+DBS Vickers report, 24 Nov 2026:
+https://www.dbs.com.sg/treasures-private-client/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/BBCA_IJ_11242026.xml
+- DBS FY27F consolidated net profit: Rp65.1 T; growth 7.7%.
+- FY27F ROAE: 20.8%; FY27F BVPS: Rp2,631.
+- FY27F payout assumption: 72%; implied DPS about Rp380.
+- FY27F NIM 5.9%; loan growth 8.7%; deposit growth 8.5%.
+- GGM assumptions explicitly stated by DBS: cost of equity 9.4%, long-term growth 3.0%, FY27F ROAE 20.8%.
+- DBS target PBV 2.8x FY27F BVPS, yielding Rp7,366.8 mechanically; published target price Rp7,300. Small difference reflects rounding / target-price convention.
+- DBS separately says the market price Rp5,800 at report date implied CoE around 11.1% and risk premium 3.3%. This is the market-implied CoE at that price, NOT the 9.4% CoE input used in its target-price GGM.
+
+Korea Investment / UOB Kay Hian report, 25 Nov 2026:
+https://kh.co.id/en/research/company-id-bank-central-asia-25112026
+- Target Rp6,600 based on 2.5x FY27F P/B, after a 120 bps CoE increase.
+- Implied FY27F BVPS from target / multiple = Rp2,640; this is an arithmetic inference from rounded target and multiple, not a separately disclosed book-value forecast.
+- Analyst highlights: Oct-26 bank-only net profit Rp5.2 T (+11.0% YoY); 10M26 +4.4%; LAR 4.6%, NPL 1.8%, CAR 27.5%; securities and reverse repo Rp492 T (31% assets). It sees limited further loan repricing and elevated funding costs as caps on NIM expansion in 2027.
+- Both target prices are analyst estimates, not issuer guidance.
+
+### Corrected like-for-like market multiple comparison
+- Latest confirmed closing price remains Rp6,075 on 1 Dec 2026; 2 Dec 05:30 WIB snapshot is not a closing price.
+- Against DBS FY27F BVPS Rp2,631, Rp6,075 implies about 2.31x FY27F P/BV.
+- DBS target Rp7,300 is about 2.77x DBS FY27F BVPS and implies +20.2% price upside from Rp6,075, excluding dividends.
+- Korea Investment target Rp6,600 implies +8.6% price upside from Rp6,075, excluding dividends. Its 2.5x target multiple implies FY27F BVPS of about Rp2,640.
+- These are analyst forecast-basis comparisons; the targets do not constitute independently established intrinsic value.
+
+### Reconciled justified-PBV calculation using DBS's own inputs
+Formula: justified P/BV = (ROE - g) / (CoE - g).
+- ROE 20.8%, CoE 9.4%, long-term growth 3.0% -> justified P/BV = (20.8%-3.0%)/(9.4%-3.0%) = 2.78125x.
+- Applied to DBS FY27F BVPS Rp2,631 -> Rp7,316/share, broadly consistent with DBS published target Rp7,300.
+- This is a reproduction / consistency check of DBS's model, not independent validation. It inherits DBS's assumptions and forecast basis.
+- Sensitivity at the same FY27F BVPS Rp2,631:
+  - CoE 10.4%, ROE 20.8%, g 3.0% -> 2.405x -> approx Rp6,326.
+  - CoE 11.4%, ROE 20.8%, g 3.0% -> 2.119x -> approx Rp5,575.
+  - ROE 19.8%, CoE 9.4%, g 3.0% -> 2.625x -> approx Rp6,906.
+  - ROE 21.8%, CoE 9.4%, g 3.0% -> 2.938x -> approx Rp7,728.
+- Sensitivity demonstrates that a 100 bps change in CoE has material valuation impact; MSCI-related risk premium and funding/NIM uncertainty must be explicit.
+
+### Correction to Section 16
+- Section 16's "Base" case used CoE 11.1% and described it as aligned to DBS implied CoE. That is incorrect for reproducing DBS's target valuation: 11.1% is DBS's estimate of market-implied CoE at Rp5,800, whereas its target-price GGM uses 9.4%.
+- The Rp5,874 base sensitivity in Section 16 must remain historical / illustrative only and must not be represented as a reproduction of DBS fair value.
+- The corrected DBS-model reproduction is approximately Rp7,316 using 9.4% CoE, 3.0% growth and 20.8% ROE.
+- The 11.1% market-implied CoE observation is retained as a separate market-risk diagnostic, not a target-model input.
+
+### November monthly-report availability check
+- BCA official investor-relations financial-report page, checked 2 Dec 2026:
+https://www.bca.co.id/en/tentang-bca/hubungan-investor/laporan-presentasi/laporan-keuangan
+- The monthly report listing currently shows October 2026 as the latest 2026 monthly publication and does not list November 2026.
+- Status: CONFIRMED from the current public listing as checked during this audit; November 2026 monthly financial report is not yet listed there. Do not fabricate November results or infer their publication.
+- Next checkpoint: revisit the official listing when updated.
+
+### Valuation status after reconciliation
+- DBS GGM methodology and key assumptions: CONFIRMED as DBS analyst methodology.
+- Independent intrinsic value / company-endorsed target: INSUFFICIENT DATA.
+- Analyst target references: PARTIAL (DBS Rp7,300; Korea Investment Rp6,600; both dated 24–25 Nov 2026).
+- Reproduced DBS target-model value around Rp7,316: CALCULATED / THIRD-PARTY MODEL REPRODUCTION, not independent fair value.
+- Consistent valuation framework now uses FY27F consolidated BVPS for analyst-target comparisons. Do not mix it with October individual BVPS from earlier sections.
 
