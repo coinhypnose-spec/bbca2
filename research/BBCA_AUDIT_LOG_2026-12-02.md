@@ -985,3 +985,75 @@ The engine should expose every input and calculated annual row (opening BV, ROE,
 
 ### Next audit step
 Audit CoE construction and bank-specific risk premium assumptions, including the analyst risk-free-rate inputs and market-implied CoE. Then compare the reverse-implied CoE/ROE frontier with disclosed macro and bank capital evidence. Do not calibrate a point CoE from one broker target alone.
+
+
+## 30. Cost of equity forensic audit — 2 Dec 2026
+
+### Objective
+Reconstruct the cost-of-equity assumptions disclosed by DBS and Kiwoom, compare them with the Indonesian sovereign yield environment and country-risk-premium evidence, and calculate a market-implied CoE diagnostic using the latest confirmed BBCA closing-price reference. Do not force one "correct" CoE while source conventions and dates remain inconsistent.
+
+### Market and macro anchors
+- CONFIRMED by Bank Indonesia: BI-Rate was raised 25 bps to 6.00% on 18 Nov 2026. This is a monetary-policy rate, not an equity risk-free rate.
+- MARKET REFERENCE: Indonesia 10-year government bond yield was 7.786% on 1 Dec 2026 in the retrieved market history. A separate ADB AsianBondsOnline snapshot shows 10-year yield 7.777% at 30 Nov 2026. These are market reference yields, not automatically default-free risk-free rates.
+- Country-risk inputs are not perfectly synchronized. Damodaran's country-risk material is updated periodically; the Jan 5 2026 table reports Indonesia total ERP 6.69% and country risk premium 2.46%, while a Nov 1 2026 secondary data presentation citing Damodaran reports mature-market premium 3.2973%, default spread 1.62%, country risk premium 2.46% and total ERP 5.7573%. Do not combine these different-date snapshots as if they were one synchronized dataset.
+
+### DBS CoE reconstruction
+From DBS's Nov 24 2026 BBCA report:
+- GGM inputs: CoE 9.4%, long-term g 3.0%, FY27F ROAE 20.8%, FY27F BVPS Rp2,631.
+- DBS describes its 9.4% CoE as risk-free rate 7.8% plus risk premium 1.6%; it says the CoE was calibrated to BBCA's five-year market-implied CoE, rather than derived from beta and market risk premium.
+- The same report separately says at share price Rp5,800, BBCA implied CoE was about 11.1%, equivalent to a risk premium about 3.3% over 7.8%. These are distinct quantities: 9.4% is the analyst's target-valuation input; 11.1% is the market-implied diagnostic at the then-referenced Rp5,800 price. Do not conflate them.
+- Recalculate market-implied CoE at the audit's latest confirmed close Rp6,075, holding DBS FY27F ROAE 20.8%, g 3.0% and BVPS Rp2,631 constant:
+  P/B = 6,075 / 2,631 = 2.3090x.
+  CoE = g + (ROE - g) / P/B = 3.0% + 17.8% / 2.3090 = approximately 10.71%.
+  Implied premium over the 7.786% 10-year yield reference = approximately 2.92 percentage points.
+- This is a reverse-GGM diagnostic, not an independent observed risk premium. It inherits DBS's ROAE, BVPS and terminal-growth assumptions and the 10-year yield is only a proxy reference.
+
+### Kiwoom CAPM reconstruction
+From the Kiwoom 2 Nov 2026 report inputs previously extracted in the audit:
+- Risk-free rate 7.45%; beta 0.804; ERP 6.56%.
+- CAPM arithmetic: 7.45% + 0.804 × 6.56% = 12.724%, reproducing the disclosed 12.72% CoE input.
+- The arithmetic is CONFIRMED. The economic comparability is only PARTIAL: the exact tenor/date/source/definition of the 7.45% risk-free input, beta estimation window and market index, and ERP vintage/method are not all independently established in the report extract available to this audit.
+- A 6.56% Indonesia ERP already appears to be a country-adjusted total ERP in the July 2026 Damodaran-derived dataset. If the 7.45% risk-free input is an unadjusted local sovereign yield, a sovereign-risk component may be counted in both the yield and the total ERP. This is a methodological risk to investigate, not a confirmed error, because the exact risk-free-rate construction used by Kiwoom is not fully sourced.
+
+### Alternative country-risk framework — diagnostic only
+A coherent local-currency framework must avoid mixing an unadjusted sovereign yield with a country-adjusted ERP without checking for double counting. Illustrative components from the Nov 1 2026 Damodaran-derived snapshot are mature ERP 3.2973%, default spread 1.62%, relative equity volatility 1.5185, country premium 2.46%, total ERP 5.7573%.
+- If, purely illustratively, the 1 Dec 10-year yield 7.786% is adjusted by subtracting the 1.62% default spread, adjusted Rf would be 6.166%. This mixes dates and is not a production-grade Rf estimate.
+- Applying beta 0.804 to the total ERP gives 6.166% + 0.804 × 5.7573% = approximately 10.795%.
+- Applying beta only to mature ERP and adding country premium separately gives 6.166% + 0.804 × 3.2973% + 2.46% = approximately 11.277%.
+- These are alternative conventions, not a recommended range: treatment of country risk relative to beta must be consistent with the selected valuation framework and data definitions. They illustrate why a single ERP figure cannot be combined casually with any local bond yield.
+
+### CoE evidence comparison
+- DBS target CoE: 9.4% — analyst valuation assumption, calibrated to a five-year market-implied series.
+- DBS market-implied CoE at Rp5,800: approximately 11.1% — source-reported reverse valuation.
+- MEQI recalculated market-implied CoE at Rp6,075: approximately 10.71% — reverse-GGM using DBS FY27 assumptions.
+- Kiwoom CAPM CoE: approximately 12.72% — arithmetic reproducible, input methodology partially documented.
+- The 10% / 11% / 12% CoE sensitivity in Section 29 brackets several of these reference points but does not establish the correct CoE.
+
+### Audit interpretation and controls
+1. Never treat BI-Rate as risk-free rate; it is the policy rate.
+2. Record risk-free yield tenor, currency, date, sovereign spread adjustment and source.
+3. Store mature ERP, country default spread, country risk premium and total ERP separately. Prevent adding CRP twice.
+4. Store beta source, index, frequency, lookback period, relevering method and date. A naked beta is insufficient evidence.
+5. Separate broker target CoE from market-implied CoE. Reverse-implied CoE is conditional on the valuation model's ROE, g and BVPS.
+6. Compare CoE only on a consistent currency and nominal/real basis with forecast cash flows and growth.
+7. Keep multiple CoE conventions as separately labeled scenarios until source definitions can be reconciled.
+
+### Status
+- CONFIRMED: DBS disclosed 9.4% valuation CoE, 7.8% risk-free reference and 1.6% premium; it separately disclosed market-implied CoE about 11.1% at Rp5,800.
+- CONFIRMED: Kiwoom CAPM arithmetic reproduces 12.72% from 7.45%, beta0.804 and ERP6.56%.
+- CONFIRMED: at Rp6,075, DBS-assumption reverse-GGM implies CoE approximately 10.71%.
+- PARTIAL: 10-year yield and country-risk data are sourced, but not all definitions and dates align.
+- UNVERIFIED: the correct BBCA beta, synchronized Indonesian ERP, sovereign-adjusted IDR risk-free rate, and normalized forward CoE.
+- INSUFFICIENT DATA: one definitive point CoE to use as the sole MEQI valuation input.
+
+### Sources
+- Bank Indonesia, 18 Nov 2026 BI-Rate decision: https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx
+- Indonesia 10-year yield history, 1 Dec 2026: https://www.investing.com/rates-bonds/indonesia-10-year-bond-yield-historical-data
+- ADB AsianBondsOnline, 30 Nov 2026 market snapshot: https://asianbondsonline.adb.org/indonesia/
+- DBS BBCA report, 24 Nov 2026: https://www.dbs.com.sg/treasures-private-client/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/BBCA_IJ_11242026.xml
+- Kiwoom BBCA Equity Update, 2 Nov 2026: https://www.kiwoom.co.id/market/detailMarketReportMain?id=5249
+- Damodaran country risk premiums, 5 Jan 2026: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/ctryprem.html
+- Damodaran country-risk methodology, July 2026: https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/countryrisk2026.pdf
+
+### Next audit step
+Proceed to normalized earnings / sustainable ROE quality: separate bank-only actuals from consolidated analyst forecasts; test earnings mix, NIM, fees, operating cost, credit cost and capital return. Do not set a point CoE until the input-convention audit is complete.
