@@ -4,7 +4,7 @@
 BBCA-FUNDAMENTAL-10M26-20261202-01
 
 ## Scope
-Continue the BBCA fundamental audit using official BCA October 2026 monthly publication, September 2026 individual/consolidated financial statements and 9M26 corporate presentation. This log records verified findings accessed on 2026-12-02. Monetary values are Rp trillion unless stated otherwise.
+Continue the BBCA fundamental audit using official BCA October 2026 monthly publication, September 2026 individual/consolidated financial statements and 9M26 corporate presentation, plus BI/OJK macro context. Findings below are evidence-based as of 2026-12-02. Monetary values are Rp trillion unless stated otherwise.
 
 ## Evidence and verified findings
 
@@ -69,16 +69,40 @@ In the bank credit note:
 - The nine-month income statement impairment expense is Rp2.176 T individual and Rp2.754 T consolidated. The consolidated 9M26 comparative was Rp3.523 T in 9M25.
 - Point-in-time CKPN stock, period impairment expense and write-offs are different accounting measures; never treat them as interchangeable.
 
+### 7. Macro / banking-industry context
+Official Bank Indonesia M2 report for October 2026:
+https://www.bi.go.id/en/publikasi/laporan/Documents/Broad-Money-Development-M2-October-2026.pdf
+- Banking industry loan growth: 12.7% YoY in Oct-26 (12.8% in Sep-26).
+- Banking industry third-party funds growth: 8.8% YoY in Oct-26.
+- Industry demand deposit growth: 11.8%; savings growth 8.7%; time-deposit growth 6.3%.
+- M2 growth accelerated to 9.3% YoY from 8.5%.
+Official BI decision 18 November 2026:
+https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx
+- BI-Rate increased 25 bps to 6.00%; Deposit Facility 5.25%; Lending Facility 6.75%.
+Official OJK October 2026 board meeting release:
+https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.aspx
+- OJK reported Sep-26 banking credit growth 13.26% YoY; DPK growth 8.22%; gross NPL 2.07%; net NPL 0.82%; LAR 8.50%; CAR 24.30%.
+- Macro interpretation: higher policy rates and currency-stability focus are a headwind to funding-cost relief / NIM recovery. BI's macroprudential easing and system liquidity measures are a counterbalance. BBCA's October loan growth of 12.47% and DPK growth of 8.01% (based on the supplied Oct-25 vs Oct-26 individual comparison) are around/slightly below the BI October industry rates; the comparison should remain explicitly period/basis-labelled.
+
+### 8. Market snapshot and provisional valuation
+- Last verified market close before the 2 Dec session: Rp6,075 on 1 Dec 2026 (historical price source: https://stockanalysis.com/quote/idx/BBCA/history/).
+- 2 Dec pre/open snapshot also showed Rp6,075; it is not a confirmed 2 Dec closing price (Ajaib snapshot: https://ajaib.co.id/saham/aset/BBCA?time_range=1W).
+- Individual TTM EPS estimate from FY2025 individual net profit less 10M25 individual net profit plus 10M26 individual net profit was previously calculated around Rp480.40. The exact 10M25 PDF input must be re-verified before treating this as final.
+- September 2026 individual total equity was Rp273.788 T; October individual total equity was Rp278.390 T. Using 123.27505bn issued shares gives provisional Oct BVPS about Rp2,258.29.
+- At Rp6,075, provisional PER on EPS Rp480.40 is about 12.65x; PBV on BVPS Rp2,258.29 is about 2.69x.
+- Valuation remains PROVISIONAL: confirm exact 10M25 net profit source, whether denominator should use weighted-average or period-end shares, treasury-share treatment, and whether a bank-only or consolidated framework is being valued. Do not mix individual EPS with consolidated equity or ratios.
+
 ## Important data limitations
 - October monthly report is individual and does not supply full October NPL/LAR/staging ratios.
 - October NPL, LAR, NPL coverage, LAR coverage and stage migration remain INSUFFICIENT DATA.
 - No October stage-by-stage ECL movement table has been verified.
 - The reason for the September-to-October CKPN decline (recoveries, write-offs, exposure changes, model/parameter changes, FX or other movements) remains UNVERIFIED.
 - A September staging table and an October balance sheet cannot establish the October stage mix.
+- BI October industry DPK and loan growth are preliminary / published at sector level; not a direct one-to-one peer comparison with BBCA individual cumulative data.
 
 ## Corrections / audit cautions
-- September individual loan CKPN around Rp30.49 T is now verified exactly as Rp30.488189 T. October is Rp30.292280 T. The month-on-month decrease is approximately Rp195.9 billion (-0.64%), while individual gross loans grew 0.77%.
-- Prior conversational analysis used a 2 Dec 2026 price / PER / PBV snapshot. Revalidate exact market close/time, share count, EPS basis and BVPS basis before publishing final valuation.
+- September individual loan CKPN around Rp30.49 T is verified exactly as Rp30.488189 T. October is Rp30.292280 T. The month-on-month decrease is approximately Rp195.9 billion (-0.64%), while individual gross loans grew 0.77%.
+- Prior conversational analysis used a 2 Dec 2026 price / PER / PBV snapshot. The Rp6,075 price is treated here as the 1 Dec close / 2 Dec early snapshot, not a confirmed 2 Dec close.
 - Keep Bank Only ratios separate from consolidated ratios. The official 9M26 presentation shows Bank Only CAR 27.5%, not the 28.1% figure previously mentioned in conversation.
 - Prior valuation estimate needs revalidation. Do not use an unverified intraday quote as official closing price.
 
@@ -90,16 +114,20 @@ In the bank credit note:
 - 9M26 credit staging / migration / write-off: CONFIRMED from interim report.
 - Consolidated LAR / NPL nominal balances: CONFIRMED from official BCA presentation.
 - October NPL / LAR / staging: INSUFFICIENT DATA.
-- Final valuation update: PARTIAL pending validated market price and consistent EPS/BVPS basis.
+- Macro / sector context through Oct-26 and BI policy through Nov-26: CONFIRMED.
+- Valuation: PARTIAL / PROVISIONAL pending exact 10M25 source and final price / share-count reconciliation.
 
 ## Next actions
-1. Verify current/last trading session close on 2 Dec 2026 from a reliable exchange or price source; do not assume intraday quote equals close.
-2. Rebuild TTM EPS and BVPS using consistent individual or consolidated data, clearly label basis, and reconcile share count / treasury stock / weighted average shares.
+1. Verify exact 10M25 individual net profit from the official October 2025 BCA monthly report.
+2. Rebuild TTM EPS and BVPS using consistent individual data, reconcile weighted-average shares / treasury stock and period-end share count.
 3. Rebuild impairment bridge using 10M26 vs 10M25 and 9M26 vs 9M25, keeping individual and consolidated separate.
-4. Assess funding / liquidity and macro conditions using current Bank Indonesia, OJK and BCA primary data.
-5. Reassess fair value and investment conclusion only after these checks.
+4. Reassess rate sensitivity: funding cost repricing, asset repricing, CASA mix, securities yields and NIM under BI-Rate 6.00%.
+5. Finalize fair value scenarios and investment conclusion only after these checks.
 
 ## Sources
 - BCA October 2026 monthly financial report (official): https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-ind.pdf
 - BCA September 2026 financial report (official): https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-september-2026.pdf
 - BCA 9M26 corporate presentation (official): https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-presentasi-perusahaan.pdf
+- BI October 2026 M2 report (official): https://www.bi.go.id/en/publikasi/laporan/Documents/Broad-Money-Development-M2-October-2026.pdf
+- BI November 2026 policy-rate decision (official): https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx
+- OJK October 2026 board meeting release (official): https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.aspx
