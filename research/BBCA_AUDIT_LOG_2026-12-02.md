@@ -134,6 +134,20 @@ https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/2
 - Analyst-calculated PPOP growth of 2.65% shows underlying pre-provision operating growth is positive but modest.
 - Valuation at about 12.6x indicative bank-only TTM earnings and 2.68x bank-only book value is not an obvious deep-value entry; upside depends on earnings growth and sustained premium franchise economics.
 
+
+
+## 12. External analyst cross-check: October monthly NIM rebound
+Source: DBS Vickers Securities Indonesia, 16 Nov 2026, "Bank-Only 10M26: Margin Recovery Resumes in October, Funding Advantage Remains Intact":
+https://www.dbs.com.sg/private-banking/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/BBCA_IJ_11152026.xml
+- DBS estimates October 2026 standalone monthly NIM rebounded 41 bps MoM to 6.0%.
+- DBS estimates earning-asset yield increased 38 bps MoM to 6.9%, while cost of funds eased 4 bps MoM to 1.0%.
+- 10M26 cumulative NIM was estimated at 5.6%, down 35 bps YoY; earning-asset yield down 34 bps YoY to 6.5%, cumulative CoF stable at 1.1%.
+- DBS estimates October monthly NII rose 7% MoM to Rp7.4 T; monthly NPAT Rp5.2 T (+11% YoY).
+- DBS reports October monthly PPOP Rp6.6 T (+6% MoM), provision Rp180bn versus Rp7bn in Sep, monthly CoC 0.2%; LDR 81.5%, CASA 85.8%.
+- DBS view: maintain BUY, TP Rp8,000; analyst forecast and valuation, not company guidance or an independently verified intrinsic value.
+- Status: PARTIAL / THIRD-PARTY ANALYST ESTIMATE. The BCA October monthly publication does not disclose monthly NIM, monthly CoF or asset yield directly.
+- Interpretation: October standalone margin rebound is a meaningful positive counter-signal to the cumulative NII pressure. It does not erase the 10M cumulative NIM decline; it needs confirmation in November/4Q26 data. Do not treat the monthly NIM estimate as official BCA-reported data.
+
 ## Important data limitations
 - October monthly report is individual and does not supply full October NPL/LAR/staging ratios.
 - October NPL, LAR, NPL coverage, LAR coverage and stage migration remain INSUFFICIENT DATA.
@@ -156,7 +170,7 @@ https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/2
 - 9M26 credit staging / migration / write-off: CONFIRMED from interim report.
 - Consolidated LAR / NPL nominal balances: CONFIRMED from official BCA presentation.
 - October NPL / LAR / staging: INSUFFICIENT DATA.
-- Macro / sector context through Oct-26 and BI policy through Nov-26: CONFIRMED.
+- Macro / sector context through Oct-26 and BI policy through Nov-26: CONFIRMED.\n- October monthly NIM rebound to 6.0%: PARTIAL / DBS analyst estimate, not official BCA monthly disclosure.
 - 10M25 individual net profit and TTM net profit arithmetic: CONFIRMED.\n- TTM EPS: PARTIAL / indicative range pending exact 12-month weighted-average share count.\n- October individual BVPS: CALCULATED from official equity and derived shares outstanding.\n- PER/PBV: PARTIAL / indicative at last confirmed 1 Dec close, not confirmed 2 Dec close.
 
 ## Next actions
