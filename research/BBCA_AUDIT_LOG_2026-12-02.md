@@ -463,3 +463,67 @@ https://www.kbvalbury.com/cfind/source/files/bbca-9m26-result---261102.pdf
 - MEQI should trigger a model-basis warning when forecast P&L, balance sheet, ROE and valuation denominator cannot be confirmed to share the same consolidation basis.
 - Independent intrinsic value remains INSUFFICIENT DATA. KB Valbury's Rp9,480 is an analyst target based on its selected 3.6x FY27F P/B, not an independently verified fair value.
 
+
+
+## 21. Kiwoom blended P/BV + DDM model reproduction test — 2 Dec 2026
+
+### Primary report evidence
+Source: Kiwoom Sekuritas Indonesia, "BBCA: Stronger 9M26 Lending Supports Earnings Recovery", published 2 Nov 2026:
+https://www.kiwoom.co.id/kid/upload/mr/202611/1793611344290.pdf
+- 12-month target price: Rp7,150; report reference price Rp4,980 on 30 Oct 2026.
+- Blended valuation weights: 60% P/BV and 40% DDM.
+- P/BV leg: base amount Rp301,267bn; target multiple shown 3.58x; value Rp1,079,170bn; weighted value Rp647,502bn.
+- DDM leg: value Rp575,581bn; weighted value Rp230,232bn.
+- Combined equity value: Rp877,734bn; share count 122.84bn; intrinsic value Rp7,145/share, rounded target Rp7,150.
+- DDM assumptions: beta 0.804; risk-free rate 7.45%; equity risk premium 6.56%; terminal growth 5.00%; cost of equity 12.72%.
+- The report gives the blended components and DDM assumptions but does not show a complete DDM cash-flow schedule / terminal-value bridge in the valuation page.
+
+### Blended arithmetic reproduction
+- 60% × Rp1,079,170bn = Rp647,502bn (rounding).
+- 40% × Rp575,581bn = Rp230,232bn.
+- Sum = Rp877,734bn.
+- Rp877,734bn / 122.84bn shares = approximately Rp7,145/share.
+- The weighted-average arithmetic is CONFIRMED. It reproduces the published target price.
+
+### P/BV leg check
+- Report's consolidated FY2026F total equity is Rp301.509 T; the P/BV base amount Rp301.267 T is close but not exactly equal. The report does not explain the Rp0.242 T difference in the extracted pages.
+- Rp1,079.170 T / Rp301.267 T = approximately 3.582x, consistent with the displayed 3.58x after rounding.
+- P/BV valuation component is therefore broadly reproducible, with a small unexplained base-equity difference.
+- Using the displayed 3.58x exactly on Rp301.267 T gives Rp1,078.536 T, about Rp0.634 T below the stated value; this is consistent with use of an unrounded multiple / inputs.
+
+### DDM leg independent formula check — illustrative, not proof of Kiwoom's exact model
+Kiwoom consolidated forecast table gives DPS:
+- FY2026F: Rp327.9.
+- FY2027F: Rp345.0.
+- FY2028F: Rp368.7.
+DDM page gives CoE 12.72% and terminal growth 5.00%.
+
+A conventional Gordon-growth DDM using those three annual DPS values and a terminal value at end-FY2028 gives:
+- PV of FY2026F–FY2028F dividends: approximately Rp819.9/share.
+- Terminal value at end-FY2028 = Rp368.7 × 1.05 / (12.72% - 5.00%) = approximately Rp5,014.7/share.
+- Present value of terminal value discounted three years: approximately Rp3,501.4/share.
+- Total illustrative DDM value: approximately Rp4,321.3/share.
+- At 122.84bn shares, this is approximately Rp530.8 T, compared with Kiwoom's disclosed DDM value Rp575.581 T (approximately Rp4,685.6/share).
+- Difference: about Rp44.8 T / Rp364 per share; the conventional reconstruction is about 7.8% below Kiwoom's disclosed DDM amount.
+- This is NOT proof of a calculation error. Kiwoom may use different dividend timing, forecast horizon, payout assumptions, share count, interim dividends, or a different terminal-value convention. The report page does not disclose enough to determine the cause.
+- Status: PARTIAL / DDM MODEL NOT FULLY REPRODUCIBLE. Do not claim the DDM leg is independently validated.
+
+### Dividend payout timing clarification
+- Kiwoom's forecast table shows DPR of 70.0% for FY2026F–FY2028F, DPS of Rp327.9 / Rp345.0 / Rp368.7 and consolidated net income of Rp60.546 T / Rp64.699 T / Rp70.251 T.
+- DPS for a financial year is generally a dividend paid/distributed in the following calendar period from the prior year's earnings; comparing same-column DPS with same-column net income can therefore misstate payout.
+- Approximate aggregate dividends using 122.84bn shares:
+  - Rp327.9 × 122.84bn = Rp40.28 T, about 70.0% of FY2025 net income Rp57.537 T.
+  - Rp345.0 × 122.84bn = Rp42.38 T, about 70.0% of FY2026F net income Rp60.546 T.
+  - Rp368.7 × 122.84bn = Rp45.29 T, about 70.0% of FY2027F net income Rp64.699 T.
+- This one-year lag reconciles the displayed 70% DPR with DPS and prior-year earnings approximately. It is a timing clarification, not a payout inconsistency.
+
+### Market-price context and MEQI implications
+- Kiwoom's 43.57% upside was calculated from Rp4,980 on 30 Oct 2026. It must not be carried forward as current upside.
+- Against the audit's last confirmed close Rp6,075 on 1 Dec 2026, Rp7,150 implies approximately 17.7% price upside, excluding dividends. This is a recalculation against a later reference price, not a refreshed Kiwoom target.
+- MEQI control result:
+  - CONFIRMED: blended weighting arithmetic reproduces the published target.
+  - PARTIAL: P/BV leg broadly reproduces; a small difference in base equity / unrounded multiple remains unexplained.
+  - PARTIAL: DDM leg cannot be exactly reproduced from the visible DPS, CoE and terminal-growth assumptions; required cash-flow schedule is not disclosed in the valuation page.
+  - CONFIRMED: the apparent DPR / DPS mismatch disappears when dividend payment timing is aligned to prior-year earnings.
+  - Analyst target remains a model output, not independent fair value. No recommendation or entry zone is established by this reproduction.
+
