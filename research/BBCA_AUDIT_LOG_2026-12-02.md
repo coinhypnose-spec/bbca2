@@ -1214,3 +1214,73 @@ These are bank-only ratios. The consolidated corporate presentation separately s
 
 ### Next audit step
 Audit capital adequacy, liquidity, risk-weighted asset growth and dividend capacity. Reconcile CAR decline, retained earnings, dividends and treasury-share purchases; test whether forecast asset growth and payout can coexist with robust capital buffers.
+
+
+## 33. Capital adequacy, RWA growth and liquidity audit — 2 Dec 2026
+
+### Scope and basis
+Use the 9M26 regulatory capital schedule for individual and consolidated CET1/Tier1/CAR/RWA; use BCA's 9M26 key-ratio presentation for bank-only liquidity metrics. The equity/dividend bridge in Section 25 is parent-attributable consolidated equity. Keep these perimeters explicit.
+
+### Consolidated capital and RWA — Sep26 vs Sep25
+- Total RWA: Rp911.094T to Rp1,019.183T, +11.86%.
+- Credit-risk RWA: Rp844.627T to Rp946.907T, +12.11%.
+- Market-risk RWA: Rp13.242T to Rp16.473T, +24.40%.
+- Operational-risk RWA: Rp53.224T to Rp55.803T, +4.85%.
+- CET1 capital: Rp269.051T to Rp275.069T, +2.24%.
+- Total regulatory capital: Rp279.161T to Rp286.624T, +2.67%.
+- Consolidated CET1 ratio: 29.53% to 26.99% (-2.54 percentage points).
+- Consolidated CAR: 30.64% to 28.12% (-2.52 percentage points).
+- Individual CET1 ratio: 28.83% to 26.37%; individual CAR: 29.94% to 27.51%.
+
+Interpretation:
+1. Capital ratios compressed because RWA expanded much faster than CET1 and total capital. The decline is not evidence of an immediate capital shortfall: reported Sep26 ratios remain high, but the direction and RWA drivers need monitoring.
+2. Credit-risk RWA grew 12.1%, materially faster than consolidated gross loan growth of 7.1% YtD in the staging schedule. This may reflect mix, off-balance exposures, risk weights, foreign exchange or scope differences; the exact driver is not established.
+3. Market-risk RWA grew 24.4% from a smaller base. Investigate securities, FX and trading book exposures before attributing it to a particular risk.
+4. The 9M26 presentation's bank-only CAR is 27.5%, while consolidated CAR in the regulatory table is 28.12%. They are different perimeters, not conflicting values.
+
+### Regulatory buffer
+The regulatory schedule reports minimum capital requirement based on risk profile of 9.99% for both individual and consolidated entities. Consolidated CET1 ratio 26.99% and CAR 28.12% are substantially above that stated minimum. This comparison is not a full capital-distribution assessment: additional buffers, systemic-bank surcharge, countercyclical buffers and supervisory requirements must be considered in a complete regulatory headroom calculation. Management separately told the market the bank-only minimum CAR was around 14.5%; this is a distinct management-stated threshold and should not be conflated with the 9.99% minimum capital requirement row.
+
+### Bank-only liquidity — 9M26
+From BCA's 9M26 key-ratio presentation:
+- LDR 79.8% vs 75.6% 9M25.
+- CASA / total funding 85.6% vs 83.4%.
+- RIM 82.5% vs 79.7%; DBS notes Sep26 RIM was below the 84% lower threshold.
+- LCR 265.3% vs 306.0%.
+- NSFR 156.0% vs 160.7%.
+- Liquidity ratios remain well above the 100% Basel minimum commonly applied to LCR/NSFR, but both LCR and NSFR declined YoY. LDR and RIM rose, indicating greater deployment of funding into loans/securities.
+- CASA mix improved, supporting a low cost-of-funds advantage, but it does not remove sensitivity to deposit competition and system liquidity.
+
+### Capital distribution and parent equity
+From the official consolidated parent-equity bridge (Section 25):
+- 9M26 parent-attributable comprehensive income Rp43.318T.
+- Cash dividends Rp40.056T and treasury-share purchases Rp1.309T.
+- Parent equity rose only Rp1.953T, from Rp281.466T to Rp283.419T.
+- Dividends divided by 9M parent net income Rp45.216T is 88.6% mechanically, but this is NOT a valid same-period payout ratio: cash dividends include the FY25 final dividend and 2026 interim dividends. Preserve dividend declaration/payment timing.
+- The equity bridge reconciles exactly; the high cash distribution explains why retained capital accumulation is much lower than reported profit, alongside OCI and treasury shares.
+
+### Forecast capacity implication
+High starting capital and liquidity buffers provide capacity, but forecast loan growth and high payout cannot be treated as independent assumptions. MEQI must test projected RWA growth, CET1 generation, dividends, buybacks, risk-weight migration and capital buffers simultaneously. Do not infer that a 70%–72% payout is sustainable indefinitely from one period's reported CAR.
+
+### Status
+- CONFIRMED: Sep26 individual/consolidated RWA, CET1 capital, total capital and CAR ratios; bank-only LDR/CASA/RIM/LCR/NSFR; actual parent-equity/dividend/treasury-share bridge.
+- PARTIAL: interpretation of RWA growth drivers and capital headroom after all buffers.
+- UNVERIFIED: forward RWA density, risk-weight migration, internal capital target, stress capital needs and sustainable payout under growth.
+- INSUFFICIENT DATA: a complete forward regulatory capital forecast linked to analyst loan growth and dividend assumptions.
+
+### MEQI controls
+1. Forecast CET1 and CAR from opening capital, retained earnings, OCI, dividends, buybacks, deductions and RWA movement.
+2. Forecast RWA by credit, market and operational risk; do not proxy RWA solely from gross loans.
+3. Distinguish regulatory minimum, conservation buffer, systemic surcharge, countercyclical buffer and management target.
+4. Keep bank-only and consolidated capital/liquidity metrics separate.
+5. Link payout and buybacks to capital headroom under base/stress scenarios.
+6. Flag rising RWA faster than capital and falling LCR/NSFR even while ratios remain above minima.
+
+### Sources
+- BCA 9M26 financial report, capital adequacy and RWA schedules: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-financial-report-september-2026.pdf
+- BCA 9M26 analyst presentation, key ratios: https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-presentasi-perusahaan.pdf
+- DBS 24 Nov 2026 BBCA update (RIM and funding commentary): https://www.dbs.com.sg/treasures-private-client/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/BBCA_IJ_11242026.xml
+- Kontan 28 Oct 2026, management commentary on capital: https://keuangan.kontan.co.id/news/ini-strategi-bca-menjaga-permodalan-sampai-akhir-2026
+
+### Next audit step
+Audit valuation cross-checks and market expectations: reconcile analyst target-price assumptions, dividend timing, book-value basis and reverse-implied ROE/CoE; stress NIM, credit cost, payout, RWA and terminal assumptions. Then compile the MEQI final scorecard and unresolved evidence register.
