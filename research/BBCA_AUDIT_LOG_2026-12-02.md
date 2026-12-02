@@ -825,3 +825,58 @@ Interpretation:
 
 ### Next audit step
 Do not force a residual-income valuation yet. First source full analyst forecast balance sheets and cash-flow schedules where available, clarify KB ROAE basis, and establish a documented terminal ROE / CoE / growth transition. If the full bridge remains unavailable, use residual income only as a bounded sensitivity exercise with explicitly disclosed assumptions and no false precision.
+
+
+## 27. Terminal ROE, sustainable growth and fade-path audit — 2 Dec 2026
+
+### Objective
+Test whether near-term analyst ROE and payout assumptions can be carried unchanged into terminal value. Distinguish near-term sustainable growth (ROE × retention) from a lower perpetual growth assumption. This section defines a transparent terminal-transition framework; it does not claim the terminal assumptions are empirically proven.
+
+### Near-term sustainable growth arithmetic
+Use g_s = ROE × retention, with retention = 1 - payout. This is a simplified sustainable-growth identity; it assumes stable leverage, capital ratios, payout policy and ROE, and therefore is a diagnostic rather than a bank regulatory-capital forecast.
+
+- Kiwoom: FY27 ROE 20.7%, DPR 70%, retention 30%; implied near-term sustainable growth = 6.21%.
+- DBS: FY27 ROAE 20.8%, payout 72%, retention 28%; implied near-term sustainable growth = 5.824%.
+- KB Valbury: printed ROAE 24.1%, inferred retention about 27.14%; mechanical growth = about 6.54%. However its ROAE denominator is unresolved. Using the alternative mechanically derived ROE of about 20.56% gives about 5.58%. Neither should be adopted as a verified terminal growth rate.
+
+These calculations show that near-term sustainable growth in analyst models is approximately 5.6%–6.5%, depending on broker and the unresolved KB ROAE basis. They do not prove perpetual growth can remain at those levels.
+
+### Terminal growth and fade interpretation
+- DBS uses a 3.0% long-run growth assumption in its GGM framework, materially below its near-term ROE × retention arithmetic of 5.824%.
+- Kiwoom DDM uses 5.0% terminal growth, below its near-term arithmetic of 6.21%, but the report's DDM cash-flow bridge remains only partially reproducible (Section 21).
+- The difference between near-term sustainable growth and terminal growth requires an explicit fade path: competition, scale, capital needs, payout changes, macro conditions and mature-bank growth should progressively reduce excess growth/ROE or alter retention. The broker reports do not disclose a sufficiently detailed annual fade schedule to independently verify that transition.
+- A terminal growth rate must remain below CoE. Any scenario with g >= CoE is mathematically invalid in the constant-growth valuation formula and must be blocked by MEQI validation.
+- For a bank, growth also consumes regulatory capital. ROE × retention alone does not prove that loan growth is financeable while maintaining CET1/CAR and liquidity buffers. A production model should connect growth, risk-weighted assets, retained earnings and capital ratios.
+
+### Terminal PBV / residual-income identity cross-check
+For stable-state assumptions, justified PBV and residual-income valuation converge algebraically:
+PBV = (ROE - g) / (CoE - g)
+and
+P/B = 1 + (ROE - CoE) / (CoE - g).
+This identity is a consistency check, not an independent second valuation. A single-stage residual-income terminal value cannot validate the multi-year forecast bridge that remains incomplete in Section 26.
+
+Illustrative terminal multiple sensitivity (not price targets):
+- At ROE 20.8%, CoE 11%, g 3%, justified terminal PBV = 2.225x.
+- At ROE 20.8%, CoE 11%, g 5%, justified terminal PBV = 2.633x.
+- At ROE 18.0%, CoE 11%, g 3%, justified terminal PBV = 1.875x.
+- At ROE 18.0%, CoE 11%, g 5%, justified terminal PBV = 1.625x.
+The higher g assumption increases value only when CoE remains above g; terminal growth cannot be treated as a free uplift without a defensible capital and payout bridge.
+
+### MEQI model controls
+1. Store near-term ROE, payout, retention and implied sustainable growth separately from terminal ROE and terminal growth.
+2. Require an explicit fade horizon / fade method (linear, staged or user-defined) and disclose it. Do not silently set terminal ROE equal to forecast ROE.
+3. Validate g < CoE and reject invalid denominators / non-positive terminal spreads.
+4. For banks, connect retained earnings and asset growth to regulatory capital and risk-weighted assets; flag when the model lacks this bridge.
+5. Keep broker assumptions tagged to source and report date. Do not average broker terminal assumptions without an evidence-based aggregation rule.
+6. Identify the identity between stable-state justified PBV and residual income so the system does not present the same model twice as independent confirmation.
+7. A residual-income model should use a multi-year book-value roll-forward and discount annual residual income; terminal value is permitted only after opening/closing equity, earnings, dividends, buybacks and other equity movements are reconciled.
+
+### Status
+- CONFIRMED: near-term ROE × retention arithmetic for Kiwoom and DBS using disclosed ROE and payout; KB calculation is arithmetically reproducible but uses an unresolved ROAE.
+- CONFIRMED: DBS's terminal g 3.0% is below its near-term 5.824% sustainable-growth diagnostic; Kiwoom's 5.0% terminal g is below 6.21% near-term diagnostic.
+- PARTIAL: existence of an implicit fade is plausible from lower terminal growth, but the actual year-by-year fade schedule and capital adequacy bridge are not disclosed.
+- UNVERIFIED: sustainable terminal ROE, terminal growth, terminal payout and bank capital capacity under each forecast.
+- INSUFFICIENT DATA: a complete multi-stage residual-income point valuation.
+
+### Next audit step
+Build a parameterized multi-stage residual-income worksheet only after obtaining or explicitly specifying (as model assumptions) a full annual ROE, payout, book-value, OCI/buyback and capital path. Keep the output as sensitivity bands, not a point fair value, until the historical and forecast bridges reconcile.
