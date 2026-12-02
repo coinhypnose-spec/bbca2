@@ -387,3 +387,40 @@ Using DBS's 24 Nov 2026 FY27F assumptions:
 - The DBS target remains a third-party model output; the GGM arithmetic matches the stated inputs, but the long-run growth / payout consistency requires further clarification.
 - Do not issue a buy recommendation solely because the sum of analyst target upside and forecast dividend yield appears attractive.
 
+
+
+## 19. FY27 earnings, payout and book-value consistency cross-check — 2 Dec 2026
+
+### Source inputs — DBS Vickers FY27F consolidated analyst model
+Source: DBS Vickers, "Bank Central Asia Tbk PT: Funding Edge Powers Margin Recovery", 24 Nov 2026:
+https://www.dbs.com.sg/treasures-private-client/aics/templatedata/article/recentdevelopment/data/en/DBSV/112026/BBCA_IJ_11242026.xml
+- FY27F consolidated net profit: Rp65.1 T (detailed model summary table gives Rp65.148 T).
+- FY27F ROAE: 20.8%.
+- FY27F payout ratio: 72%.
+- FY27F DPS: approximately Rp380.
+- FY27F BVPS: Rp2,631.
+- DBS describes its long-run GGM growth assumption separately as 3.0%.
+- These are third-party analyst estimates, not BCA guidance or actual outcomes.
+
+### Arithmetic consistency checks
+Using the detailed DBS forecast figures:
+- Forecast dividend distribution = Rp65.148 T × 72% = approximately Rp46.907 T.
+- Forecast retained earnings = Rp65.148 T × 28% = approximately Rp18.241 T.
+- Simple sustainable-growth calculation = ROE × retention = 20.8% × 28% = 5.824%.
+- Net profit / ROAE implies average equity of approximately Rp313.212 T (65.148 / 20.8%).
+- FY27F BVPS Rp2,631 multiplied by the 9M26 weighted-average share reference of 122.8623bn gives an indicative equity scale of approximately Rp323.251 T. This is only a cross-check: weighted-average shares are not necessarily the exact FY27 period-end share count and the BVPS forecast may use its own denominator.
+- If the indicative ending equity is reduced by forecast retained earnings, implied beginning equity is about Rp305.009 T. The average of this rough beginning-equity estimate and indicative ending equity is Rp314.130 T, close to the Rp313.212 T average equity implied by forecast net profit / ROAE.
+- This rough bridge suggests the FY27 forecast profit, payout, ROAE and BVPS are broadly arithmetically compatible at an approximate level. It is not an exact reconciliation because dividends, OCI, treasury shares/buybacks, other equity movements, non-controlling interests and share-count timing are not fully modelled.
+
+### Interpretation of the 5.824% vs 3.0% growth question
+- The 5.824% figure is a one-period sustainable-growth identity implied by FY27F ROE and retention, not necessarily the terminal growth rate used after a transition period.
+- The rough equity bridge above supports the possibility that FY27 book value grows at around the mid-single-digit rate while DBS uses a lower 3.0% long-run GGM growth rate.
+- The published report does not provide a complete multi-year forecast equity bridge explaining when/how growth transitions from FY27's implied rate to 3.0%.
+- Therefore the earlier MODEL-CONSISTENCY QUESTION is narrowed, not closed: no clear arithmetic contradiction is visible in the FY27 one-year inputs, but the terminal-growth transition and capital assumptions remain undisclosed.
+- Status: PARTIAL. FY27 arithmetic is broadly consistent on a simplified basis; full multi-stage model remains unavailable.
+
+### MEQI test implication
+- This check demonstrates a useful MEQI control: do not compare ROE, payout, sustainable growth, terminal growth and forecast BVPS as isolated inputs. Reconcile them through retained earnings and an approximate equity roll-forward.
+- MEQI should distinguish (a) one-year retained-earnings/book-value growth from (b) terminal growth in a steady-state valuation model.
+- No independent fair value is established by reproducing an analyst's internal forecast arithmetic.
+
