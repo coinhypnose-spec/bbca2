@@ -880,3 +880,20 @@ The higher g assumption increases value only when CoE remains above g; terminal 
 
 ### Next audit step
 Build a parameterized multi-stage residual-income worksheet only after obtaining or explicitly specifying (as model assumptions) a full annual ROE, payout, book-value, OCI/buyback and capital path. Keep the output as sensitivity bands, not a point fair value, until the historical and forecast bridges reconcile.
+
+
+## 28. Dated arithmetic correction to Section 27 terminal PBV sensitivity — 2 Dec 2026
+
+A post-write arithmetic review identified one incorrect illustrative value in Section 27 and its Notion summary.
+
+For ROE 18%, CoE 11%, g 5%:
+PBV = (18% - 5%) / (11% - 5%) = 13% / 6% = 2.1667x, not 1.625x.
+
+The other cited values remain:
+- ROE 20.8%, CoE 11%, g 3%: 17.8% / 8% = 2.225x.
+- ROE 20.8%, CoE 11%, g 5%: 15.8% / 6% = 2.6333x.
+- ROE 18%, CoE 11%, g 3%: 15% / 8% = 1.875x.
+
+Corrected interpretation: with CoE fixed above g and ROE fixed, increasing g increases justified PBV in this constant-growth formula. The earlier Section 27 entry of 1.625x was an arithmetic error; preserve it as historical text and use this dated correction as the authoritative value.
+
+Status: CONFIRMED — recalculation directly from the stated formula.
