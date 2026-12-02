@@ -622,3 +622,70 @@ Use the audit's last confirmed market close, Rp6,075 on 1 Dec 2026, as a common 
 - UNVERIFIED: a defensible probability-weighted target or independent fair value. The valuation inputs and model bases are not yet sufficiently harmonized.
 - MEQI should display target-price date, reference-price date, method (pure P/B vs blended), target multiple, BVPS basis, implied upside and unresolved model warnings as separate fields. Never sort broker targets as if they were directly comparable fair values.
 - The next independent valuation work should be a transparent scenario model using official actuals and explicitly declared assumptions, not a simple average of broker targets.
+
+
+## 24. MEQI independent valuation baseline — justified P/BV scenarios — 2 Dec 2026
+
+### Objective and governance
+Build an independently parameterized valuation baseline for the MEQI BBCA test. Broker target prices are excluded from model inputs and used only as external comparison points after scenario values are calculated. This is a methodology test, not a final investment recommendation and not proof that MEQI is validated across securities.
+
+### Formula
+Use the constant-growth justified price-to-book relationship:
+
+PBV = (ROE - g) / (CoE - g)
+
+Indicative share value = justified PBV × forward BVPS.
+
+The relationship assumes a sustainable long-run ROE, stable long-run growth and a cost of equity greater than growth. It is highly sensitive to assumptions and should not be used mechanically if ROE, capital, payout or growth are not sustainable.
+
+### Input basis and limitations
+- Forward BVPS reference: Rp2,631, sourced from DBS FY27F and also consistent with Kiwoom FY27F. This is an analyst forecast, not audited actual BVPS. It is used as a temporary common denominator for a controlled scenario exercise.
+- Last confirmed market close: Rp6,075 on 1 Dec 2026.
+- Current-price implied PBV on this forward BVPS: 2.309x.
+- October 2026 monthly actuals are bank-only and unaudited; the analyst forecast denominator is consolidated. The model therefore remains a mixed-basis indicative exercise until an official consolidated FY26/FY27 equity bridge can be reconciled.
+- Scenario assumptions below are MEQI test parameters, not management guidance or sourced forecasts. They must be editable and provenance-tagged in a production MEQI implementation.
+
+### Scenario results
+
+| Scenario | Sustainable ROE | CoE | Long-run g | Justified PBV | Indicative value/share | Upside/(downside) vs Rp6,075 |
+|---|---:|---:|---:|---:|---:|---:|
+| Conservative | 18.5% | 12.0% | 4.0% | 1.8125x | Rp4,769 | -21.5% |
+| Moderate | 20.5% | 11.0% | 5.0% | 2.5833x | Rp6,797 | +11.9% |
+| Optimistic | 22.0% | 10.5% | 5.5% | 3.3000x | Rp8,682 | +42.9% |
+
+Arithmetic reproduced using the formula and Rp2,631 forward BVPS. Values are rounded to the nearest rupiah. These are scenario outputs, not point forecasts or price targets.
+
+### Sensitivity: justified PBV at long-run growth of 5%
+
+| Sustainable ROE \ CoE | 10.0% | 11.0% | 12.0% |
+|---|---:|---:|---:|
+| 18.0% | 2.600x | 2.167x | 1.857x |
+| 20.0% | 3.000x | 2.500x | 2.143x |
+| 22.0% | 3.400x | 2.833x | 2.429x |
+
+A 100bp CoE change can move justified PBV materially. This supports a range-based valuation and explicit CoE governance rather than a single unexplained multiple.
+
+### Reverse valuation diagnostic
+At g=5% and CoE=11%, the current reference price's 2.309x forward PBV implies sustainable ROE of approximately 18.85% under this simplified relationship. On the same assumptions:
+- DBS target Rp7,300 / Rp2,631 BVPS implies approximately 2.775x and sustainable ROE about 21.65%.
+- KIS target Rp6,600 / implied Rp2,640 BVPS implies 2.50x and sustainable ROE 20.0%.
+- KB Valbury target Rp9,480 / derived Rp2,606.79 BVPS implies approximately 3.637x and sustainable ROE about 26.82%.
+These reverse-implied ROEs are diagnostics only. They are not broker forecasts and do not validate the assumptions behind those targets. Kiwoom remains excluded from pure-PBV reverse comparison because its target is a 60% PBV / 40% DDM blend.
+
+### Interpretation and MEQI test implications
+1. The moderate scenario of about Rp6,797 is above the last confirmed price but below DBS and Kiwoom targets. It depends on sustaining 20.5% ROE with 11% CoE and 5% terminal growth; those assumptions require independent validation.
+2. The optimistic scenario of about Rp8,682 is still below KB Valbury's Rp9,480 target. The latter implies a high sustainable ROE under the same CoE/g diagnostic, consistent with its outlier status and unresolved ROAE basis in Section 20.
+3. The conservative scenario produces downside despite positive earnings growth. This demonstrates that operating growth alone does not guarantee attractive equity returns if CoE is high or sustainable ROE compresses.
+4. The reverse valuation diagnostic is useful for MEQI explainability: show what sustainable ROE the market price or broker target implicitly requires under user-selected CoE/g, rather than presenting target prices without context.
+5. The model must display assumptions, source/basis, formula, calculation date, BVPS period/entity basis, sensitivity and unresolved warnings. It must prevent silent mixing of bank-only actuals and consolidated forecasts.
+6. This single-stock exercise tests arithmetic, provenance handling, sensitivity and warning behavior only. It does not validate predictive accuracy, portfolio suitability, or generalization to other sectors.
+
+### Status
+- CONFIRMED: scenario arithmetic and sensitivity calculations reproduce from the stated formula and inputs.
+- PARTIAL: forward BVPS reference is supported by analyst forecasts but not independently verified as an official consolidated FY27 value.
+- PARTIAL: justified PBV is an appropriate transparent baseline for a bank valuation, but its constant-ROE/constant-growth assumptions need a deeper capital, payout and growth bridge.
+- UNVERIFIED: final independent fair value, sustainable ROE, CoE, terminal growth, and consolidated forecast denominator.
+- INSUFFICIENT DATA: probability weights for scenarios; do not compute a probability-weighted fair value.
+
+### Next audit step
+Reconcile the FY27 BVPS / equity bridge and sustainable ROE using official consolidated financial statements and analyst forecast bridges. Then add a bank-specific residual income cross-check and scenario probabilities only if evidence supports them. Keep the present scenario table as a transparent sensitivity baseline, not a recommendation.
