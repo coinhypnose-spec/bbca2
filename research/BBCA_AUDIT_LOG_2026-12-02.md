@@ -203,11 +203,11 @@ Selected line items (Rp T):
 - 10M25 individual net profit and TTM net profit arithmetic: CONFIRMED.\n- TTM EPS: PARTIAL / indicative range pending exact 12-month weighted-average share count.\n- October individual BVPS: CALCULATED from official equity and derived shares outstanding.\n- PER/PBV: PARTIAL / indicative at last confirmed 1 Dec close, not confirmed 2 Dec close.
 
 ## Next actions
-1. Verify exact 10M25 individual net profit from the official October 2025 BCA monthly report.
-2. Rebuild TTM EPS and BVPS using consistent individual data, reconcile weighted-average shares / treasury stock and period-end share count.
-3. Rebuild impairment bridge using 10M26 vs 10M25 and 9M26 vs 9M25, keeping individual and consolidated separate.
-4. Reassess rate sensitivity: funding cost repricing, asset repricing, CASA mix, securities yields and NIM under BI-Rate 6.00%.
-5. Finalize fair value scenarios and investment conclusion only after these checks.
+1. Obtain and audit the November 2026 BCA monthly publication when released; verify whether October's estimated monthly NIM rebound persists.
+2. Reconcile exact bank-only TTM weighted-average shares / treasury-stock treatment before upgrading EPS from PARTIAL to CONFIRMED.
+3. Build a bank-only residual-income / justified-PBV valuation with sourced sustainable ROE, cost of equity, long-run growth and payout assumptions; until then fair value remains INSUFFICIENT DATA.
+4. Refresh the market-price snapshot using a confirmed exchange closing price before updating PER/PBV.
+5. Keep the October-to-November CKPN and credit-quality movement under review; do not infer October stage migration from the September staging note.
 
 ## Sources
 - BCA October 2026 monthly financial report (official): https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-ind.pdf
@@ -216,3 +216,37 @@ Selected line items (Rp T):
 - BI October 2026 M2 report (official): https://www.bi.go.id/en/publikasi/laporan/Documents/Broad-Money-Development-M2-October-2026.pdf
 - BI November 2026 policy-rate decision (official): https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825426.aspx
 - OJK October 2026 board meeting release (official): https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-Oktober-2026.aspx
+
+
+## 15. Rate sensitivity and repricing framework — 2 Dec 2026
+
+### Verified starting point
+- BI-Rate was raised by 25 bps to 6.00% on 18 Nov 2026 (official BI decision linked in Sources).
+- October 2026 individual gross loans: Rp1,038.686 T.
+- October 2026 individual current accounts: Rp462.067 T; savings: Rp630.860 T; time deposits: Rp181.233 T; electronic money: Rp1.598 T.
+- Analyst-calculated CASA (current + savings): Rp1,092.927 T; analyst-calculated deposit/funding components including e-money: Rp1,275.757 T. CASA share on this defined denominator is about 85.7%.
+- 10M26 interest income +3.40% YoY; interest expense +9.85%; NII +2.41%.
+- DBS estimates October standalone monthly NIM rebounded to 6.0% (+41 bps MoM), while 10M26 cumulative NIM was estimated at 5.6%, down 35 bps YoY. These NIM figures are third-party analyst estimates, not monthly BCA disclosures.
+- BCA 9M26 presentation reports Bank Only LDR 79.8%; DBS estimates October LDR 81.5%. The latter is not an official BCA monthly ratio.
+
+### Mechanical 25 bps sensitivity — not an earnings forecast
+Using October month-end balances only, and assuming an instantaneous 25 bps annualized rate change on the specified balance:
+- On the full Rp1,038.686 T loan balance, +25 bps yield would mechanically equal about Rp2.597 T annual gross interest income; a 10% repriced share would equal about Rp0.260 T.
+- On the Rp181.233 T time-deposit balance, +25 bps funding cost would mechanically equal about Rp0.453 T annual interest expense; a 10% repriced share would equal about Rp0.045 T.
+- These figures are simple balance × rate calculations. They are NOT expected P&L impact, because average balances, repricing dates, contractual rate floors/caps, deposit beta, asset beta, maturity mix, hedges, customer behavior, and tax are not modelled.
+- Current/savings balances also carry interest costs; treating CASA as zero-cost funding would be incorrect. The monthly publication does not provide sufficient repricing/beta detail to calculate a defensible net interest sensitivity.
+- The loan-side and time-deposit-side examples use different balance bases and repricing assumptions; do not subtract them to claim a net benefit or loss.
+
+### Interpretation
+- CONFIRMED: the cumulative 10M26 income statement shows funding expense growing faster than interest income, which constrained NII growth.
+- PARTIAL: DBS's October monthly estimate suggests a sharp one-month margin recovery, but it does not yet prove a durable trend. It needs confirmation in November/4Q26 reporting.
+- CONFIRMED: the deposit mix remains CASA-heavy on the analyst-defined October balance calculation, which is a structural funding advantage, but not immunity from higher deposit pricing.
+- RISK: BI-Rate at 6.00% raises the hurdle for margin recovery if deposit repricing runs ahead of loan/security asset repricing. Conversely, asset yields may reset upward and liquidity competition may ease; actual net effect is unverified.
+- INSUFFICIENT DATA: no verified BBCA-specific deposit beta, loan beta, securities repricing ladder, average interest-bearing balance or monthly NIM bridge is available in the October publication. No point estimate for 2027 NIM or net interest income is justified yet.
+
+### What would close the rate-sensitivity gap
+1. Obtain the November 2026 monthly publication when available and compare interest income/expense run-rate, deposit mix and loan growth.
+2. Obtain the next official quarterly filing / investor presentation with NIM, CoF, asset yield and funding mix disclosures.
+3. Build an asset-liability repricing schedule only from disclosed maturity/repricing buckets; if unavailable, retain explicit low/base/high beta assumptions and label them analyst scenarios.
+4. Keep the 25 bps calculations above as scale illustrations only, not as forecast inputs.
+
