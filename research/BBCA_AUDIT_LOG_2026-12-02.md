@@ -203,11 +203,11 @@ Selected line items (Rp T):
 - 10M25 individual net profit and TTM net profit arithmetic: CONFIRMED.\n- TTM EPS: PARTIAL / indicative range pending exact 12-month weighted-average share count.\n- October individual BVPS: CALCULATED from official equity and derived shares outstanding.\n- PER/PBV: PARTIAL / indicative at last confirmed 1 Dec close, not confirmed 2 Dec close.
 
 ## Next actions
-1. Obtain and audit the November 2026 BCA monthly publication when released; verify whether October's estimated monthly NIM rebound persists.
-2. Reconcile exact bank-only TTM weighted-average shares / treasury-stock treatment before upgrading EPS from PARTIAL to CONFIRMED.
-3. Build a bank-only residual-income / justified-PBV valuation with sourced sustainable ROE, cost of equity, long-run growth and payout assumptions; until then fair value remains INSUFFICIENT DATA.
-4. Refresh the market-price snapshot using a confirmed exchange closing price before updating PER/PBV.
-5. Keep the October-to-November CKPN and credit-quality movement under review; do not infer October stage migration from the September staging note.
+1. Reconcile bank-only versus consolidated forecasts and obtain forecast balance-sheet/equity, payout and ROE assumptions to replace the mixed-basis justified-PBV sensitivity.
+2. Seek the underlying valuation assumptions/methodology for DBS Rp7,300 and Korea Investment Rp6,600; keep both as analyst targets only.
+3. Obtain and audit the November 2026 BCA monthly publication when released; verify whether October's estimated monthly NIM rebound persists.
+4. Refresh price, PER and PBV from a confirmed IDX closing price; the latest confirmed close in this audit remains 1 Dec 2026 at Rp6,075.
+5. Keep CKPN / credit quality and the MSCI foreign-flow risk under review; do not convert scenario outputs into a formal entry zone.
 
 ## Sources
 - BCA October 2026 monthly financial report (official): https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-ind.pdf
@@ -249,4 +249,49 @@ Using October month-end balances only, and assuming an instantaneous 25 bps annu
 2. Obtain the next official quarterly filing / investor presentation with NIM, CoF, asset yield and funding mix disclosures.
 3. Build an asset-liability repricing schedule only from disclosed maturity/repricing buckets; if unavailable, retain explicit low/base/high beta assumptions and label them analyst scenarios.
 4. Keep the 25 bps calculations above as scale illustrations only, not as forecast inputs.
+
+
+
+## 16. Preliminary residual-income / justified-PBV valuation scenarios — 2 Dec 2026
+
+### External analyst evidence (not company guidance)
+DBS Vickers BBCA coverage page, publication date 25 Nov 2026:
+https://www.dbs.com.sg/treasures/aics/stock-coverage/templatedata/article/equity/data/en/DBSV/012014/BBCA_IJ.xml
+- Displayed target price Rp7,300 and BUY recommendation as of publication.
+- DBS forecast consolidated net profit: Rp60.474 T FY2026F and Rp65.148 T FY2027F; FY2027F profit growth 7.7%.
+- DBS forecast FY2027F ROAE 20.8%, NIM 5.9%, loan growth 8.7%, and cost of equity around 11.1% implied by its valuation discussion.
+- DBS states FY2027F P/BV 2.2x and five-year historical average 3.9x. These are analyst forecasts/valuation judgments, not audited outcomes.
+- DBS identifies potential foreign passive outflows if MSCI reclassifies Indonesia to Standalone status as a material downside risk; it states a decision is due by end-Jun-27. Earlier-than-expected rate cuts could also compress asset yields/NIM.
+- Report disclaimer says estimates/valuations are judgmental and may not materialize.
+
+Korea Investment & Sekuritas Indonesia report, 25 Nov 2026:
+https://kh.co.id/en/research/company-id-bank-central-asia-25112026
+- BUY maintained; target price Rp6,600, reference price Rp5,800 at publication, implied upside 13.8%.
+- Uses 2.5x 2027F P/B and raised cost of equity by 120 bps.
+- Notes funding costs and limited SME loan repricing could cap NIM expansion in 2027.
+- This is a separate analyst opinion; do not average mechanically with DBS target.
+
+### Simplified justified-PBV cross-check (analyst scenarios, not formal target price)
+Formula for a steady-state bank:
+Justified P/BV = (sustainable ROE - long-run growth) / (cost of equity - long-run growth).
+This is a simplified stable-growth relationship. It assumes ROE, growth and cost of equity are sustainable and internally consistent; it is not a multi-stage residual-income DCF and does not model transition years.
+
+Reference book value:
+- October 2026 individual equity and analyst-derived shares gave indicative BVPS Rp2,267.73 (see Section 10).
+- This is a current/October book-value anchor, not forecast FY2027 book value. Applying a steady-state multiple to it is a sensitivity exercise only.
+
+Illustrative scenario assumptions and outputs:
+- Bear: sustainable ROE 19.0%, CoE 12.5%, growth 4.5% -> justified P/BV 1.81x -> indicative value Rp4,110/share.
+- Base: sustainable ROE 20.8% (aligned to DBS FY27F ROAE estimate), CoE 11.1% (DBS implied CoE), growth 5.0% (analyst assumption) -> justified P/BV 2.59x -> indicative value Rp5,874/share.
+- Bull: sustainable ROE 22.0%, CoE 10.5%, growth 5.5% -> justified P/BV 3.30x -> indicative value Rp7,484/share.
+- Versus last confirmed close Rp6,075 on 1 Dec 2026: illustrative scenario gaps are Bear -32.3%, Base -3.3%, Bull +23.2%.
+- These are not price targets or recommendations. Bear/bull ROE, CoE and growth are explicit analyst assumptions; base-case ROE and CoE are anchored to DBS estimates but still not company guidance. Current BVPS is individual basis, while DBS forecast ROAE/earnings are consolidated; therefore this is a mixed-basis cross-check and cannot be upgraded to a definitive valuation.
+- The market price at Rp6,075 implies a premium to October individual book value of about 2.68x. The model's base scenario is below market, while the bull scenario requires stronger sustainable ROE and/or lower CoE than the base.
+- Do not call Rp5,874 fair value. Label it "base-case justified-PBV sensitivity" until bank-only forecast book value, bank-only sustainable ROE, payout and CoE are reconciled.
+
+### Valuation conclusion
+- PARTIAL: independent analyst targets currently span at least Rp6,600 (Korea Investment) to Rp7,300 (DBS) in reports published 25 Nov 2026. Their assumptions and methods differ; these are external analyst targets, not objective intrinsic value.
+- PARTIAL: simplified justified-PBV sensitivity spans Rp4,110–Rp7,484 using explicit assumptions and October individual BVPS. Range is wide and basis-mixed.
+- INSUFFICIENT DATA: a fully consistent BBCA bank-only multi-stage residual-income valuation with forecast equity/book value, sustainable ROE, payout and cost of equity sourced on one reporting basis.
+- Current decision: do not publish a single fair value or formal entry zone yet. A valuation range can be presented only as scenario sensitivity with assumptions clearly visible.
 
