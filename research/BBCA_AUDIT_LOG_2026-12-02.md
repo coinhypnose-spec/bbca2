@@ -4,55 +4,102 @@
 BBCA-FUNDAMENTAL-10M26-20261202-01
 
 ## Scope
-Continue the BBCA fundamental audit using the official October 2026 monthly publication and the official 9M26 corporate presentation / consolidated interim statements. This log records only findings verified from sources accessed on 2026-12-02. Monetary values are Rp trillion unless stated otherwise.
+Continue the BBCA fundamental audit using official BCA October 2026 monthly publication, September 2026 individual/consolidated financial statements and 9M26 corporate presentation. This log records verified findings accessed on 2026-12-02. Monetary values are Rp trillion unless stated otherwise.
 
 ## Evidence and verified findings
 
-### 1. October 2026 monthly publication
-- Source: BCA Monthly Financial Report, 31 October 2026, individual, unaudited.
-- Official report URL: https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-ind.pdf
-- Gross loans: Rp1,038.686 T.
-- Total assets: Rp1,602.560 T.
-- Loan loss allowance (CKPN) against loans: Rp30.292 T.
-- Total financial-asset impairment allowance: Rp31.198 T.
-- Net interest income: Rp68.075 T.
-- Impairment expense (income statement, cumulative Jan-Oct): Rp2.356 T.
-- Net profit (cumulative Jan-Oct): Rp50.379 T.
-- Deposits from demand deposits, savings, time deposits and e-money are presented separately in the report; any DPK/CASA aggregation must be explicitly labelled as analyst-derived.
-- Basis warning: this is bank-only / individual and unaudited. Do not combine with consolidated 9M26 figures as if reporting bases match.
+### 1. October 2026 monthly publication — individual, unaudited
+Official source: https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-ind.pdf
+- Gross loans: Rp1,038.686169 T.
+- Total assets: Rp1,602.560191 T.
+- Loan CKPN: Rp30.292280 T.
+- Total financial-asset impairment allowance: Rp31.198035 T.
+- Net interest income (Jan-Oct cumulative): Rp68.075282 T.
+- Impairment expense (Jan-Oct cumulative): Rp2.356432 T.
+- Net profit (Jan-Oct cumulative): Rp50.379300 T.
+- DPK/CASA values are analyst-derived sums of reported deposit components and must be labelled accordingly.
+- This is bank-only / individual and unaudited. Do not combine with consolidated 9M26 values as though the reporting bases match.
 
-### 2. 9M26 risk indicators
-- Source: BCA official 9M26 corporate presentation, 27 October 2026.
-- Bank-only key ratios: gross NPL 1.8%; NPL coverage 167.5%; LAR 4.6%; LAR coverage 71.2% (including off-balance sheet); CAR 27.5%; LDR 79.8%; NSFR 156.0%; LCR 265.3%; ECL / total loans 3.0%.
-- Consolidated LAR presentation: total LAR Rp48.4 T at Sep-26 versus Rp46.7 T at Dec-25; NPL outstanding Rp18.7 T versus Rp16.5 T; special mention Rp18.5 T versus Rp17.8 T; current restructured Rp11.2 T versus Rp12.4 T.
-- Interpretation: nominal NPL increased year-to-date, while the reported NPL ratio was 1.8% and consolidated LAR ratio improved to 4.6%. Do not infer that nominal risk exposure fell merely from ratio improvement.
+### 2. September-to-October CKPN comparison — individual
+Official September report: https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-september-2026.pdf
+Official October report: link above.
+- September 30, 2026 individual gross loans: Rp1,030.718519 T.
+- September individual loan CKPN: Rp30.488189 T.
+- October individual gross loans: Rp1,038.686169 T.
+- October individual loan CKPN: Rp30.292280 T.
+- Gross loans increased Rp7.967650 T (+0.7730%) from Sep to Oct.
+- Loan CKPN declined Rp0.195909 T (-0.6426%).
+- CKPN / gross loans declined from 2.95795% to 2.91640%, a decrease of 0.04155 percentage point.
+- Interpretation: the stock of loan CKPN declined slightly while gross loans grew. This is a monitoring signal, not proof of reserve inadequacy or credit deterioration. October monthly publication does not provide the full staging / NPL / LAR bridge needed to explain the movement.
 
-### 3. Important data limitation
-- The October monthly report is individual and does not provide the same full NPL/LAR/risk-ratio disclosure as the 9M26 consolidated presentation.
-- October NPL, LAR, NPL coverage, LAR coverage and staging migration remain INSUFFICIENT DATA from the monthly report alone.
-- The October CKPN loan allowance balance is a point-in-time stock, while impairment expense is a cumulative period flow. They are not interchangeable and cannot alone explain reserve releases, write-offs, recoveries or ECL model movements.
+### 3. 9M26 risk indicators — bank-only
+Source: BCA official 9M26 corporate presentation, 27 October 2026:
+https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-presentasi-perusahaan.pdf
+- Gross NPL 1.8%; NPL coverage 167.5%; LAR 4.6%; LAR coverage 71.2% (including off-balance sheet); CAR 27.5%; LDR 79.8%; NSFR 156.0%; LCR 265.3%; ECL / total loans 3.0%.
+- These are Bank Only figures; do not relabel them consolidated.
+
+### 4. 9M26 consolidated LAR / NPL presentation
+Same official BCA 9M26 corporate presentation.
+- Total LAR Rp48.4 T at Sep-26 versus Rp46.7 T at Dec-25.
+- NPL outstanding Rp18.7 T versus Rp16.5 T.
+- Special mention Rp18.5 T versus Rp17.8 T.
+- Current restructured Rp11.2 T versus Rp12.4 T.
+- Interpretation: nominal NPL increased year-to-date, while consolidated LAR ratio improved to 4.6%. Do not infer nominal risk exposure fell from ratio improvement alone.
+
+### 5. 9M26 staging and credit migration — bank credit note in interim filing
+Official BCA September 2026 interim report:
+https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-september-2026.pdf
+The credit note reports:
+- Stage 1 gross loans: Rp999.730 T at Sep-26 vs Rp934.456 T at Dec-25 (+7.0%).
+- Stage 2 gross loans: Rp21.077 T vs Rp19.583 T (+7.6%).
+- Stage 3 gross loans: Rp18.636 T vs Rp16.194 T (+15.1%).
+- Total gross loans in this note: Rp1,039.443 T vs Rp970.233 T (+7.1%).
+- Gross transfers into Stage 3: Rp10.629 T; transfers from Stage 3 to Stage 2: Rp2.331 T; transfers from Stage 3 to Stage 1: Rp1.177 T.
+- Net changes in Stage 3 exposure: -Rp2.155 T.
+- Write-offs from Stage 3 during Jan-Sep: Rp2.592 T.
+- Stage 3 ending balance: Rp18.636 T.
+- Interpretation: Stage 3 exposure grew faster than total loans. The Rp10.629 T is gross inflow, not net NPL addition. Stage 3 movement must be read together with transfers out, net exposure changes, write-offs and FX.
+- Stage 3 allowance at Sep-26: Rp11.046 T; this is stage-specific ECL, not the same as NPL coverage ratio.
+
+### 6. Allowance movement and write-offs
+In the bank credit note:
+- Total loan allowance increased from Rp29.752 T at Dec-25 to Rp30.897 T at Sep-26.
+- Stage-specific allowance at Sep-26: Stage 1 Rp11.524 T; Stage 2 Rp8.327 T; Stage 3 Rp11.046 T.
+- The allowance movement table records Rp2.592 T write-offs in the period. The write-off is shown as a movement in Stage 3 gross exposure and a corresponding reversal in the Stage 3 allowance roll-forward; do not treat it as a fresh impairment charge.
+- The nine-month income statement impairment expense is Rp2.176 T individual and Rp2.754 T consolidated. The consolidated 9M26 comparative was Rp3.523 T in 9M25.
+- Point-in-time CKPN stock, period impairment expense and write-offs are different accounting measures; never treat them as interchangeable.
+
+## Important data limitations
+- October monthly report is individual and does not supply full October NPL/LAR/staging ratios.
+- October NPL, LAR, NPL coverage, LAR coverage and stage migration remain INSUFFICIENT DATA.
+- No October stage-by-stage ECL movement table has been verified.
+- The reason for the September-to-October CKPN decline (recoveries, write-offs, exposure changes, model/parameter changes, FX or other movements) remains UNVERIFIED.
+- A September staging table and an October balance sheet cannot establish the October stage mix.
 
 ## Corrections / audit cautions
-- Prior conversational analysis quoted a September individual CKPN figure around Rp30.49 T and compared it with October Rp30.29 T. That September input must be re-opened and source-verified before retaining the month-on-month change or deriving a coverage ratio.
-- Prior conversational analysis used a price / PER / PBV snapshot for 2 Dec 2026. Revalidate the exact market close/time, share count, EPS basis and book value basis before publishing a final valuation.
-- Do not label the bank's capital ratio as consolidated if it is taken from the Bank Only key-ratios table. The official 9M26 presentation shows Bank Only CAR 27.5%; a different consolidated CAR figure must be separately sourced.
+- September individual loan CKPN around Rp30.49 T is now verified exactly as Rp30.488189 T. October is Rp30.292280 T. The month-on-month decrease is approximately Rp195.9 billion (-0.64%), while individual gross loans grew 0.77%.
+- Prior conversational analysis used a 2 Dec 2026 price / PER / PBV snapshot. Revalidate exact market close/time, share count, EPS basis and BVPS basis before publishing final valuation.
+- Keep Bank Only ratios separate from consolidated ratios. The official 9M26 presentation shows Bank Only CAR 27.5%, not the 28.1% figure previously mentioned in conversation.
+- Prior valuation estimate needs revalidation. Do not use an unverified intraday quote as official closing price.
 
 ## Current status
-- October balance sheet and income statement: CONFIRMED from official BCA PDF.
-- 9M26 bank-only risk ratios: CONFIRMED from official BCA presentation.
-- 9M26 consolidated LAR / NPL nominal balances: CONFIRMED from official BCA presentation.
+- October individual balance sheet and income statement: CONFIRMED.
+- September individual CKPN and loan balance: CONFIRMED.
+- September-to-October individual CKPN change: CALCULATED from official statements; reason for movement UNVERIFIED.
+- 9M26 bank-only risk ratios: CONFIRMED.
+- 9M26 credit staging / migration / write-off: CONFIRMED from interim report.
+- Consolidated LAR / NPL nominal balances: CONFIRMED from official BCA presentation.
 - October NPL / LAR / staging: INSUFFICIENT DATA.
-- September-to-October CKPN movement: PARTIAL pending verification of September individual balance and exact classification.
 - Final valuation update: PARTIAL pending validated market price and consistent EPS/BVPS basis.
 
 ## Next actions
-1. Retrieve and verify the September 2026 individual CKPN loan allowance and related loan balance from an official BCA filing before calculating the month-on-month change.
-2. Inspect 9M26 consolidated notes for ECL staging, gross carrying amount, allowance movement, write-offs and recoveries; separate bank-only and consolidated tables.
-3. Rebuild the impairment bridge: cumulative 10M26 vs 10M25 expense, Q3 QoQ movement, recoveries and write-offs where disclosed.
-4. Recalculate EPS TTM and PER/PBV using a verified 2 Dec 2026 market price and consistent reporting basis; show bank-only and consolidated valuation separately if both are useful.
-5. Reassess the investment conclusion only after these checks.
+1. Verify current/last trading session close on 2 Dec 2026 from a reliable exchange or price source; do not assume intraday quote equals close.
+2. Rebuild TTM EPS and BVPS using consistent individual or consolidated data, clearly label basis, and reconcile share count / treasury stock / weighted average shares.
+3. Rebuild impairment bridge using 10M26 vs 10M25 and 9M26 vs 9M25, keeping individual and consolidated separate.
+4. Assess funding / liquidity and macro conditions using current Bank Indonesia, OJK and BCA primary data.
+5. Reassess fair value and investment conclusion only after these checks.
 
 ## Sources
 - BCA October 2026 monthly financial report (official): https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-ind.pdf
+- BCA September 2026 financial report (official): https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-september-2026.pdf
 - BCA 9M26 corporate presentation (official): https://www.bca.co.id/-/media/Feature/Report/File/Berita-Investor/2026/20261027-9m26-presentasi-perusahaan.pdf
-- BCA consolidated interim financial statements, 30 September 2026 (official): https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Triwulan/2026/20261027-laporan-keuangan-konsolidasi-pt-bca-tbk-periode-30-september-2026-billingual.pdf
