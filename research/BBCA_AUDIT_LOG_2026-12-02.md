@@ -424,3 +424,42 @@ Using the detailed DBS forecast figures:
 - MEQI should distinguish (a) one-year retained-earnings/book-value growth from (b) terminal growth in a steady-state valuation model.
 - No independent fair value is established by reproducing an analyst's internal forecast arithmetic.
 
+
+
+## 20. Independent analyst forecast cross-check — KB Valbury — 2 Dec 2026
+
+### Source and forecast basis
+Source: KB Valbury Sekuritas, "BBCA — Resilient Earnings; Inline 9M26", 2 Nov 2026:
+https://www.kbvalbury.com/cfind/source/files/bbca-9m26-result---261102.pdf
+- Report headline target price: Rp9,480; BUY; reference price Rp4,980 on 30 Oct 2026.
+- Target methodology disclosed at summary level: 3.6x FY27F P/B. The detailed derivation of the selected 3.6x multiple / cost of equity is not provided in the extracted report text.
+- FY27F consolidated forecast net profit: Rp64.279 T.
+- FY27F forecast shareholder equity: Rp321.352 T; total equity including NCI Rp321.624 T.
+- FY27F retained earnings: Rp301.869 T, versus Rp284.422 T in FY26F.
+- FY27F ROAE shown in the key metrics table: 24.1%.
+- The report's financial statements and selected ratios need to be treated carefully: its earnings and balance-sheet forecast tables are consolidated, while the ROE series resembles BCA's disclosed Bank Only ROE series. The report does not explicitly reconcile the ROAE denominator/basis in the extracted material.
+
+### Independent arithmetic checks
+- Increase in retained earnings from FY26F to FY27F: Rp17.447 T.
+- Against FY27F net profit Rp64.279 T, the retained-earnings increase implies retention of approximately 27.14% and an implied payout of approximately 72.86%, assuming retained earnings movement is attributable only to retained current-year profit. This is an approximation; other adjustments may affect retained earnings.
+- Shareholder equity increases from Rp303.903 T to Rp321.352 T, or Rp17.449 T, almost exactly matching the retained-earnings increase. This is a strong internal arithmetic consistency signal for the forecast balance-sheet bridge.
+- Average of FY26F and FY27F shareholder equity = Rp312.628 T.
+- FY27F net profit / this simple average equity = approximately 20.56%, not the 24.1% ROAE printed in the key metrics table.
+- Average equity implied by Rp64.279 T net profit / 24.1% ROAE is approximately Rp266.718 T, materially below the forecast shareholder-equity average of Rp312.628 T.
+- The discrepancy is not automatically an error: ROAE could be calculated on a different entity basis, equity definition, or profit numerator. However, the report does not provide the bridge needed to verify it.
+- Using the report's market-information share count of 123.275bn as a simple denominator, FY27F shareholder equity implies BVPS of about Rp2,606.79. The target Rp9,480 then implies about 3.64x P/B, broadly consistent with the rounded 3.6x headline multiple. Exact analyst share-count / BVPS convention is not separately reconciled in the report.
+
+### Cross-analyst comparison with DBS
+- DBS FY27F consolidated net profit: Rp65.148 T; KB Valbury: Rp64.279 T. Difference is approximately 1.33%, so the two earnings forecasts are close.
+- DBS FY27F ROAE: 20.8%; KB Valbury printed FY27F ROAE: 24.1%, a 3.3 percentage-point gap despite similar forecast net profit.
+- DBS FY27F BVPS: Rp2,631; KB Valbury forecast shareholder equity / 123.275bn shares gives an approximate Rp2,607. These are close in magnitude but not identical and use potentially different share-count / equity conventions.
+- The ROAE gap is a material comparability issue. BCA's official 9M26 Bank Only ROE is 23.9%; this is close to the 23.9% figure used in KB Valbury's historical ratio series. This raises a plausible hypothesis that KB Valbury's ROAE series may be Bank Only while its forecast P&L and balance sheet are consolidated. This hypothesis is NOT CONFIRMED because the report does not explicitly label the forecast ROAE basis or provide the denominator bridge.
+- Do not average DBS and KB Valbury ROAE or directly compare their justified-PBV outputs until the basis is reconciled.
+
+### MEQI control result
+- CONFIRMED: KB Valbury's forecast retained-earnings movement and shareholder-equity movement are internally close; implied payout is about 72.9%.
+- PARTIAL: target-price multiple is broadly reproducible from forecast equity and a simple share-count reference.
+- UNVERIFIED / BASIS RECONCILIATION REQUIRED: the 24.1% forecast ROAE denominator and entity basis do not reconcile to the report's consolidated profit and forecast shareholder equity using a simple average-equity calculation.
+- MEQI should trigger a model-basis warning when forecast P&L, balance sheet, ROE and valuation denominator cannot be confirmed to share the same consolidation basis.
+- Independent intrinsic value remains INSUFFICIENT DATA. KB Valbury's Rp9,480 is an analyst target based on its selected 3.6x FY27F P/B, not an independently verified fair value.
+
