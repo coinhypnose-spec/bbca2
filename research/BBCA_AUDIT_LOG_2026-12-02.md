@@ -148,6 +148,27 @@ https://www.dbs.com.sg/private-banking/aics/templatedata/article/recentdevelopme
 - Status: PARTIAL / THIRD-PARTY ANALYST ESTIMATE. The BCA October monthly publication does not disclose monthly NIM, monthly CoF or asset yield directly.
 - Interpretation: October standalone margin rebound is a meaningful positive counter-signal to the cumulative NII pressure. It does not erase the 10M cumulative NIM decline; it needs confirmation in November/4Q26 data. Do not treat the monthly NIM estimate as official BCA-reported data.
 
+
+
+## 13. Non-interest income and operating-cost quality — 10M25 vs 10M26
+Source: official BCA October 2025 and October 2026 monthly income statements, both individual and unaudited:
+- 10M25: https://www.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2025/20251114-laporan-keuangan-publikasi-bulanan-oktober-2025-eng.pdf
+- 10M26: https://pustaka.bca.co.id/-/media/Feature/Report/File/S8/Laporan-Bulanan/2026/20261113-laporan-keuangan-publikasi-bulanan-oktober-2026-eng.pdf
+Selected line items (Rp T):
+- Fees / commission / administration: 15.892 -> 16.906 (+6.38%).
+- Gain on sale of financial assets: 2.012 -> 2.376 (+18.08%).
+- Realised spot / derivatives: 0.994 -> 1.432 (+44.11%).
+- Dividend income: 2.200 -> 1.970 (-10.46%).
+- Other income: 1.123 -> 1.074 (-4.38%).
+- Fair-value gains/losses on financial assets: +0.222 -> -0.176.
+- FX translation gains/losses: +0.014 -> -0.060.
+- Selected aggregate of these non-interest income lines: Rp22.457 T -> Rp23.522 T (+4.74%); analyst-calculated sum.
+- Personnel expenses: 13.372 -> 13.544 (+1.28%).
+- Promotion expenses: 0.959 -> 1.110 (+15.67%).
+- Other expenses: 11.831 -> 12.517 (+5.79%).
+- Sum of personnel, promotion and other expenses: Rp26.163 T -> Rp27.170 T (+3.85%); analyst-calculated sum.
+- Interpretation: fee income growth is a healthier recurring support than relying only on trading / asset-sale gains. But gains from asset sales and realised derivatives also contributed materially; fair-value/FX lines turned negative and dividend income fell. Operating expenses grew faster than fee income, so operating leverage remains limited. The aggregate non-interest sum includes volatile items and must not be described as pure recurring fee income.
+
 ## Important data limitations
 - October monthly report is individual and does not supply full October NPL/LAR/staging ratios.
 - October NPL, LAR, NPL coverage, LAR coverage and stage migration remain INSUFFICIENT DATA.
